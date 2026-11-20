@@ -1,0 +1,13 @@
+{
+    "notebook.outline.showMarkdownHeadersOnly": true,
+    "markdown.preview.doubleClickToSwitchToEditor": true,
+    "markdown.preview.openMarkdownLinks": "inPreview",
+    "editor.screenReaderAnnounceInlineSuggestion": false,
+    "editor.inlineSuggest.edits.allowCodeShifting": "never",
+    "editor.inlineSuggest.edits.showLongDistanceHint": false,
+    "editor.inlineSuggest.experimental.emptyResponseInformation": false,
+    "editor.inlineSuggest.triggerCommandOnProviderChange": false,
+    "editor.inlineSuggest.enabled": false,
+    "editor.inlineSuggest.syntaxHighlightingEnabled": false,
+    "editor.inlineSuggest.suppressInSnippetMode": false
+}
