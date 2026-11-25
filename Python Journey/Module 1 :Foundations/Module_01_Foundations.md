@@ -3,7 +3,7 @@
 Welcome to **Module 01**! Before memorizing commands, your goal here is to build a mental model of **what Python is actually doing behind the scenes** every time it reads a line of your code.
 
 > **How to use this guide:**
-> Read each topic slowly, trace the dry runs by hand, and try running the examples on your computer. At the end of each topic, try the **Assignment Questions** without looking up answers—then share your code with me for review and feedback! (Note: Everything in this module can be solved using only what is taught in Module 01—no `if` statements or loops needed yet!)
+> Read each topic slowly, trace the dry-run tables on paper, and run the examples in your editor. Instead of putting 40+ separate assignment questions after every topic, this guide ends with a **short combined practice set** so we can practice Module 01 interactively together in chat! (Note: Everything in this module uses only Module 01 concepts—no `if` statements or loops needed yet!)
 
 ---
 
@@ -14,6 +14,7 @@ Welcome to **Module 01**! Before memorizing commands, your goal here is to build
 4. [Topic 4: Type Inspection & Type Conversion (Casting)](#topic-4-type-inspection--type-conversion-casting)
 5. [Topic 5: User Input & Output Formatting](#topic-5-user-input--output-formatting)
 6. [Topic 6: Operators & Order of Operations](#topic-6-operators--order-of-operations)
+7. [Module 01 Summary & Quick Practice (To Do Together)](#module-01-summary--quick-practice-to-do-together)
 
 ---
 
@@ -67,7 +68,7 @@ Every line runs in order.
 ```python
 # Printing a formatted receipt header for a small coffee shop
 
-# Print a top border by repeating "=" or typing it directly
+# Print a top border
 print("==============================")
 
 # Pass multiple values separated by commas; print() adds a space between them
@@ -105,28 +106,6 @@ Thank you for visiting!
    - *Wrong:* `print("Hello)` -> `SyntaxError: unterminated string literal`
    - *Fix:* Every opening `(` needs a closing `)`, and every opening `"` or `'` needs a matching closing quote.
 
-### 5. Assignment Questions (Topic 1)
-*(Solve these on your own and send me your code—do not look for solutions yet!)*
-
-**Easy:**
-1. Write a script that prints your name on the first line and your favorite hobby on the second line.
-2. Print a single line containing three words (`"Learn"`, `"Code"`, `"Grow"`) by passing them as three separate comma-separated arguments inside a single `print()` call.
-3. Add a comment at the top of a script explaining what the script does, print `"Step 1"`, print a blank line using `print()`, and then print `"Step 2"`.
-
-**Medium:**
-4. Print a 4-line text "business card" box made out of dashes (`-`) and pipes (`|`) displaying a fictional name and job title inside.
-5. Write a script that prints the phrase `Python says: "Hello!"` (notice that the double quotes around `Hello!` must actually appear in the output!). *Hint: think about single quotes `'...'` vs double quotes `"..."`.*
-6. Predict on paper what this code outputs **before** running it, then run it to verify and explain why in a comment:
-   ```python
-   # print("A")
-   print("B") # print("C")
-   print("D", "E")
-   ```
-
-**Logic Challenges:**
-7. Using **only three `print()` statements**, draw a symmetrical 3-row pyramid made of `*` characters (1 star centered on row 1, 3 stars on row 2, 5 stars on row 3). Think carefully about spaces before the stars!
-8. Write a tiny script that simulates a 3-step countdown (`3`, `2`, `1`, `Liftoff!`), using comments next to each line to document the exact execution order and what happens at the end of the file.
-
 ---
 
 ## Topic 2: Variables & Memory Labels
@@ -152,7 +131,7 @@ In math, `=` means *"these two sides are equal."*
 In Python, **`=` is an action**, not a statement of equality:
 1. **First**, Python completely evaluates everything on the **right side** of `=`.
 2. **Second**, Python attaches the name on the **left side** of `=` to that result.
-(Equality checking in Python uses two equals signs: `==`, which we will cover in Topic 6.)
+*(Equality checking in Python uses two equals signs: `==`, covered in Topic 6.)*
 
 **Line-by-line dry run of the code above:**
 
@@ -250,35 +229,6 @@ Checkpoint remains: 60
    - *Why:* Remember Python reads top to bottom! At line 1, the `city` label does not exist yet.
    - *Fix:* Always define variables *before* using them.
 
-### 5. Assignment Questions (Topic 2)
-
-**Easy:**
-1. Create three variables: `first_name`, `country`, and `birth_year`. Print each of them on separate lines.
-2. Create a variable `balance = 100`. On the next line, subtract `25` from `balance` and save the result back into `balance`. Print the final `balance`.
-3. Fix the invalid variable names in this snippet so the code runs cleanly using `snake_case`:
-   ```python
-   2nd_player = "Liam"
-   user-score = 50
-   high score = 100
-   ```
-
-**Medium:**
-4. Trace this code **on paper first** (write down what `x`, `y`, and `z` hold after every line), then run it to check your trace:
-   ```python
-   x = 4
-   y = x + 3
-   x = 10
-   z = x + y
-   y = z
-   print(x, y, z)
-   ```
-5. Write a script that stores `item_price = 15` and `quantity = 4`, calculates `subtotal`, applies a `discount = 10`, stores the final value in `final_total`, and prints `final_total`.
-6. Suppose `a = 5` and `b = 12`. Without typing the literal numbers `12` or `5` again, write code to **swap** their values so `a` becomes `12` and `b` becomes `5`. Print `a` and `b`. *(Hint: You can use a third temporary variable `temp`!)*
-
-**Logic Challenges:**
-7.Now try the **swap problem again (`a = 5`, `b = 12`)**, but this time **do NOT use a third variable** (`temp`) and do NOT use Python's shortcut `a, b = b, a`—solve it purely using arithmetic (`+` and `-`)! Trace each line to prove why it works.
-8. A store starts with `stock = 50`. In the morning, it sells `12` units. At noon, a delivery doubles whatever stock is currently left. In the afternoon, `8` units are sold. Using only **one** variable named `stock` (no other variables), update `stock` step by step and print the remaining stock after each event.  
-
 ---
 
 ## Topic 3: Core Primitive Data Types
@@ -367,34 +317,12 @@ Phone: None
    - *Fix:* Capitalize the first letter: `True`, `False`, `None`.
 2. **Putting quotes around booleans or `None`:**
    - *Wrong:* `is_admin = "False"` or `result = "None"`
-   - *Why:* `"False"` is a **string** of 5 letters, not the boolean `False`! (Worse yet, later you'll learn `"False"` is treated as "truthy" because it isn't empty!)
+   - *Why:* `"False"` is a **string** of 5 letters, not the boolean `False`! (Worse yet, `"False"` is treated as "truthy" because it isn't empty!)
    - *Fix:* Never put quotes around `True`, `False`, or `None`.
 3. **Writing commas inside large numbers:**
    - *Wrong:* `population = 1,000,000`
    - *Why:* Commas have a special meaning in Python (they create a **tuple** of three numbers `(1, 0, 0)`, not one million!).
    - *Fix:* Write `1000000` or use underscores for readability: `1_000_000` (Python ignores underscores inside numbers!).
-
-### 5. Assignment Questions (Topic 3)
-
-**Easy:**
-1. Create one variable for each of the 5 primitive types (`int`, `float`, `str`, `bool`, `None`), using descriptive `snake_case` names for a movie ticket booking. Print all five.
-2. What is the difference between `0`, `0.0`, `"0"`, and `None`? Explain in comments inside a `.py` file.
-3. Rewrite `distance = 149,600,000` cleanly in Python using underscore separators so it represents one hundred forty-nine million six hundred thousand as a single `int`, and print it.
-
-**Medium:**
-4. Look at these values and classify each one's exact data type (`int`, `float`, `str`, `bool`, or `NoneType`) **before** testing them:
-   - `a = "True"`
-   - `b = 4.0`
-   - `c = -12`
-   - `d = False`
-   - `e = ""`
-   - `f = None`
-5. Write a script representing a product in an online store (`product_name`, `price`, `quantity_in_stock`, `is_on_sale`, `discount_code`). Set `discount_code` to represent "no code applied yet". Print a clear summary across multiple lines.
-6. Test `print(0.1 + 0.2)` in Python, and write a short comment above it explaining why the output isn't strictly `0.3`.
-
-**Logic Challenges:**
-7. Why would a developer store a customer's **ZIP/postal code** (like `"02138"`) or **phone number** as a `str` instead of an `int`? Write your answer in comments and demonstrate with a small code example what happens if you store `02138` as an integer (hint: try `zip_code = 02138` vs `zip_code = 2138`).
-8. Imagine designing a weather sensor variable `temperature_c`. Suppose the sensor fails to report a reading today. Explain in comments why setting `temperature_c = 0` is a dangerous logic bug compared to setting `temperature_c = None`.
 
 ---
 
@@ -473,7 +401,7 @@ print(message)
 ```text
 Total for 3 Notebooks: $13.5
 ```
-*(In Topic 5, you will learn **f-strings**, which make building messages like line 14 much cleaner!)*
+*(In Topic 5, you will learn **f-strings**, which make building messages like `message` above much cleaner!)*
 
 ### 4. Common Beginner Mistakes
 1. **Trying to pass a decimal string directly to `int()`:**
@@ -488,28 +416,6 @@ Total for 3 Notebooks: $13.5
    - *Fix:* Either convert with `str(25)` -> `print("Age: " + str(25))`, pass as separate arguments `print("Age:", 25)`, or use an f-string (Topic 5).
 4. **Assuming `bool("False")` is `False`:**
    - *Trap:* `"False"` is a 5-character non-empty string, so `bool("False")` evaluates to **`True`**!
-
-### 5. Assignment Questions (Topic 4)
-
-**Easy:**
-1. Create `a = "10"` and `b = "20"`. Print `a + b` (concatenation), then convert both to integers and print their mathematical sum.
-2. Create `num = 7.89`. Print `type(num)`, convert `num` to an `int` stored in `whole_num`, and print `whole_num` and `type(whole_num)`.
-3. Convert `0`, `1`, `""`, `"0"`, and `None` using `bool(...)` and print all 5 results.
-
-**Medium:**
-4. You are given `score_str = "89.5"`. Convert it into a floating-point number, add `5.5` to it, and print a sentence using `+` concatenation that says: `"Final score: 95.0"`.
-5. Given `hours = "4"` and `rate = "18.50"`, compute `pay` as a number, then print `type(pay)` and `"Weekly pay: <pay>"`.
-6. Predict what each line prints **before** running it, then test in Python:
-   ```python
-   print(int(True) + int(True))
-   print(str(5) + str(5))
-   print(int(float("7.9")))
-   print(bool(" "))
-   ```
-
-**Logic Challenges:**
-7. Look closely at `print(bool(" "))` from question 6 (a string containing a single space character). Why did it evaluate to `True` instead of `False`? Write a clear explanation in comments, contrasting `""` vs `" "`.
-8. Suppose you have `age = 21` and `years_to_add = "9"`. Show **two different ways** to produce the integer `30`, and **one way** to produce the string `"219"` without changing the original two variables.
 
 ---
 
@@ -602,22 +508,6 @@ Final total: $57.23
 4. **No trailing space inside the `input()` prompt:**
    - *Ugly UI:* `input("Enter name:")` makes the user type jammed right against the colon (`Enter name:Alice`).
    - *Fix:* Add a space at the end: `input("Enter name: ")`.
-
-### 5. Assignment Questions (Topic 5)
-
-**Easy:**
-1. Ask the user for their favorite color and favorite food using two `input()` calls, then print `"You love <color> and eating <food>!"` using an f-string.
-2. Ask the user for two whole numbers, convert them to `int`, and print `"The sum of <a> and <b> is <sum>."` using an f-string.
-3. Ask the user for a word and a repeat count (an integer), then print the word repeated that many times using `*`.
-
-**Medium:**
-4. Build a **Rectangle Area & Perimeter Calculator**: ask the user for `length` and `width` (allow decimals with `float`), then print both the area and perimeter formatted to 2 decimal places (`:.2f`).
-5. Ask the user for a temperature in Celsius (`float`), convert it to Fahrenheit using the formula $F = C \times \frac{9}{5} + 32$, and print `"25.0°C is 77.0°F"` (formatted to 1 decimal place with `:.1f`).
-6. Ask the user for their `annual_salary` (`float`) and calculate their `monthly_salary`. Print the result cleanly formatted as currency with 2 decimal places (`$...`).
-
-**Logic Challenges:**
-7. **Split-the-Bill Calculator:** Ask the user for: (a) total bill amount, (b) tip percentage, and (c) number of friends splitting the bill (`int`). Calculate the total with tip and how much **each person** pays, formatted to 2 decimal places. Explain in comments what happens if the user types `"100"` vs `"100.50"` and why `float()` handles both while `int()` would crash on `"100.50"`.
-8. Ask the user to type a number (for example, `7`), and **without converting it yet**, print `type()` of the raw input, then convert it to `float`, then convert that to `int`, printing the value and type at each stage. Try entering `7.9` when you run it and explain in comments why `int(input(...))` would fail on `7.9` while `int(float(input(...)))` succeeds (and what data gets lost!).
 
 ---
 
@@ -758,28 +648,29 @@ Allowed on ride: True
 4. **Confusing `/` and `//`:**
    - `10 / 4` is `2.5` (float), whereas `10 // 4` is `2` (int). And remember `10 / 2` is `5.0` (float), not `5`!
 
-### 5. Assignment Questions (Topic 6)
+---
 
-**Easy:**
-1. Ask the user for an integer `n`. Print whether `n` is greater than `100` (`True`/`False`) and whether `n` is divisible by `3` (`True`/`False`).
-2. Start with `health = 100`. Use shorthand operators (`-=`, `+=`, `*=`) to: subtract `35` damage, add `15` potion healing, and multiply by `2` for a shield boost. Print `health` after each step.
-3. Evaluate these expressions on paper first, then verify with `print()`:
-   - `2 + 3 * 4 ** 2`
-   - `(2 + 3) * 4 ** 2`
-   - `19 // 5` and `19 % 5`
-   - `not (5 > 3 and 2 == 4)`
+## Module 01 Summary & Quick Practice (To Do Together)
 
-**Medium:**
-4. **Time Converter:** Ask the user for a total number of **seconds** (e.g., `3665`). Using `//` and `%`, calculate and print how many **hours**, **minutes**, and **remaining seconds** that equals (e.g., `1 hour(s), 1 minute(s), 5 second(s)`).
-5. **Exam Pass Checker:** Ask for `score` (`0–100`) and `attendance_percent` (`0–100`). Compute a boolean `passed` that is `True` only if `score >= 50` **and** `attendance_percent >= 75`, **or** if `score >= 90` (honors override regardless of attendance). Print `passed`. Pay careful attention to parentheses (`and` vs `or` precedence)!
-6. Ask the user for a number `x` (`float`). Using a single chained comparison, check whether `x` is strictly between `10` and `50` (not including `10` or `50`), and print the boolean result.
-
-**Logic Challenges:**
-7. **24-Hour Clock Wrap-Around:** Suppose the current hour on a 24-hour clock is `current_hour = 21` (9 PM). Ask the user how many hours forward to wait (`wait_hours`, e.g. `50`). Using `%`, compute the exact new hour on a 0–23 clock (for `21 + 50`, the clock lands on `23`—11 PM). Test it with `wait_hours = 3` (should give `0`, midnight!) and `wait_hours = 100`.
-8. **Leap Year Logic Expression (No `if` statements!):** In the Gregorian calendar, a year is a leap year if:
-   - It is divisible by `4` **AND** NOT divisible by `100`, **OR** it is divisible by `400`.
-   Write a script that asks the user for a `year` (`int`), stores the result in a boolean variable `is_leap_year` using a single logical expression, and prints `f"{year} is a leap year: {is_leap_year}"`. Test your expression on `2000` (`True`), `1900` (`False`), `2024` (`True`), and `2023` (`False`)!
+### Quick Guide: Module 01 Essentials
+| Concept | Example | Key Rule to Remember |
+| :--- | :--- | :--- |
+| **Variables & Assignment (`=`)** | `score = 10` | Evaluates the right side first, then attaches the label on the left |
+| **Primitive Types** | `7`, `3.5`, `"7"`, `True`, `None` | `"7"` is text (`str`), not a number; capitalize `True`, `False`, `None` |
+| **Casting (`int`, `float`, `str`, `bool`)** | `int("42")`, `float("3.5")` | `int(3.9)` truncates to `3`; only `0`, `0.0`, `""`, and `None` cast to `False` |
+| **Input & f-strings** | `age = int(input("Age: "))` | `input()` **always** returns a `str`; convert before doing math |
+| **Division & Modulo** | `7 / 2` -> `3.5`, `7 // 2` -> `3`, `7 % 2` -> `1` | `/` always returns `float`; `//` floors; `%` gives the remainder |
+| **Comparisons & Logic** | `10 <= x <= 20`, `a and b`, `a or b` | Comparisons return `bool`; precedence is `not` -> `and` -> `or` |
 
 ---
 
-*Once you finish any topic's assignments (or the whole module!), paste your solutions right in our chat. I will review your logic line by line and give you feedback before we move on to **Module 02: Control Flow**!*
+### Combined Warm-Up Practice (5 Short Exercises)
+*I kept this list short and combined across all of Module 01 so you don't have to write dozens of separate files. Pick any one below—or just tell me in chat **"Let's practice Module 01 together!"**—and we'll work through them interactively step by step.*
+
+1. **Easy (Variables, Types & f-strings):** Create variables for a store item (`item_name`, `unit_price`, `quantity`, `in_stock`). Subtract `2` from `quantity` using `-=`, compute `inventory_value`, and print a clean summary using an f-string with `:.2f`.
+2. **Easy (`input()` + Type Conversion):** Ask the user for their `name` and `birth_year` (`int`), calculate their age in `2030`, and print `"Hi <name>, in 2030 you will be <age> years old!"`.
+3. **Medium (`//`, `%` & Arithmetic):** **Time Converter:** Ask the user for a total number of `seconds` (`int`, e.g., `3665`). Using `//` and `%`, calculate and print how many `hours`, `minutes`, and `remaining_seconds` that equals.
+4. **Medium (Boolean Expressions & Chained Comparisons — No `if` needed!):** **Ride Eligibility Checker:** Ask for `height_cm` (`int`), `age` (`int`), and `has_adult` (`input("With an adult? (yes/no): ") == "yes"`). Store a single boolean `can_ride` that is `True` only when `height_cm >= 120` **and** either `12 <= age <= 65` **or** `has_adult` is `True`. Print `can_ride`.
+5. **Logic Challenge (Arithmetic Swap + Modulo Clock / Leap Year):**
+   - *(a)* Given `a = 5` and `b = 12`, swap their values using only `+` and `-` (no third variable and no `a, b = b, a`).
+   - *(b)* Given `current_hour = 21` on a 0–23 clock, ask for `wait_hours` (`int`) and use `%` to compute the new hour.

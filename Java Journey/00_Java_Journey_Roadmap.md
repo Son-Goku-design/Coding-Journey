@@ -75,6 +75,7 @@ Welcome to your structured, step-by-step **Java Programming Curriculum (*der Jav
   * Abstract Classes (*die Abstrakten Klassen*) & Abstract Methods (*die Abstrakten Methoden*)
   * Interfaces (*die Schnittstellen*) with `implements`, Default Methods & Multiple Interface Implementation
   * Enumerations (`enum` — *der Aufzählungstyp*) & Modern Java Records (`record` — *die Datensatzklasse*)
+  * *Extra Topic*: Functional Interfaces (`@FunctionalInterface` — *die Funktionalen Schnittstellen*) & Lambda Expressions (*die Lambda-Ausdrücke* `->`)
 
 ---
 
