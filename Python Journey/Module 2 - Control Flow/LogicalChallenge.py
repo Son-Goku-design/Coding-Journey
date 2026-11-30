@@ -5,15 +5,17 @@ Logic Challenge (Nested Loops + Loop else):
 """
 # Logical Challenge
 limit = int(input("Enter the upper limit: "))
-count = 0
+
 for i in range(2, limit + 1):
+    count = 0
     # Inner loop checks for any divisor between 2 and i - 1
-    for j in range(2, i):
+    for j in range(1, i + 1):
         if i % j == 0:
-            count +1
+            count +=1
+            if count > 2:
+                break
+    if count == 2:
+        print(i)        
     
-    if count > 1:
-        break
-    else: 
-        print(i)
+    
 
