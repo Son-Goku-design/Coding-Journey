@@ -1,9 +1,9 @@
-# Module 03: Functions — Reusable Logic & Scope
+# Module 03: Functions — Reusable Logic, Scope & Functional Tools
 
-Welcome to **Module 03**! In Modules 01 and 02, all your code lived from top to bottom in one long script. Now you will learn how to package logic into **named, reusable building blocks** called **functions**—making your code cleaner, easier to test, and ready for real projects (including **Milestone Project 1** right after this module!).
+Welcome to **Module 03** of your **AI & ML Engineer Python Journey**! In Modules 01 and 02, all your code lived from top to bottom in one long script. Now you will package logic into **named, pure, reusable functions**—the exact building blocks of preprocessing helpers, evaluation metrics, and ML pipelines.
 
 > **How to use this guide:**
-> Read each topic's short notes, trace how data flows *into* and *out of* each function, and try the examples in your editor. At the end, work through the difficulty-graded assignment questions (using only Modules 01–03 concepts!).
+> Read each topic's short notes, trace how data flows *into* and *out of* each function, and try the examples in your editor (`python3` or `uv run`). At the end, work through the difficulty-graded assignments plus the AI/ML bonus challenge!
 
 ---
 
@@ -12,8 +12,8 @@ Welcome to **Module 03**! In Modules 01 and 02, all your code lived from top to 
 2. [Topic 2: Parameters vs. Arguments](#topic-2-parameters-vs-arguments)
 3. [Topic 3: `return` vs. `print()`](#topic-3-return-vs-print)
 4. [Topic 4: Variable Scope (Where Variables Live)](#topic-4-variable-scope-where-variables-live)
-5. [Topic 5: Writing Clean Functions](#topic-5-writing-clean-functions)
-6. [Topic 6: Flexible Arguments (`*args`, `**kwargs`) & `lambda`](#topic-6-flexible-arguments-args-kwargs--lambda)
+5. [Topic 5: Writing Clean Functions & Type Hints Preview](#topic-5-writing-clean-functions--type-hints-preview)
+6. [Topic 6: Flexible Arguments (`*args`, `**kwargs`), `lambda` & Intro to Recursion](#topic-6-flexible-arguments-args-kwargs-lambda--intro-to-recursion)
 7. [Module 03 Summary & Assignment Questions](#module-03-summary--assignment-questions)
 
 ---
@@ -313,20 +313,21 @@ Updated balance: $145
 
 ---
 
-## Topic 5: Writing Clean Functions
+## Topic 5: Writing Clean Functions & Type Hints Preview
 
 ### 1. Simple Explanation & Real-World Analogy
 Good tools do **one specific job** well—a thermometer measures temperature; it doesn't also turn on the heater and text your landlord.
-- **Single Responsibility Principle (SRP):** Give each function **one clear purpose** and a descriptive verb name (`calculate_bmi`, `is_prime`, `format_receipt`).
+- **Single Responsibility Principle (SRP):** Give each function **one clear purpose** and a descriptive verb name (`calculate_bmi`, `is_prime`, `normalize_score`).
 - **Docstrings (`"""..."""`):** A short triple-quoted note on the **very first line** inside `def` explaining *what* the function does, its inputs, and what it returns. Editors show your docstring automatically when you hover over the function name!
+- **Type Hints Preview (AI/ML Engineering Habit):** Optional labels showing what types go in (`weight_kg: float`) and what type comes out (`-> float`). Python doesn't enforce them at runtime, but VS Code, `Pydantic`, `FastAPI`, and ML teams rely on them to catch type mismatches early!
 
 ### 2. Syntax & How the Logic Works
 ```python
-def calculate_bmi(weight_kg, height_m):
+def calculate_bmi(weight_kg: float, height_m: float) -> float:
     """Calculate and return Body Mass Index (BMI) given weight (kg) and height (m)."""
     return weight_kg / (height_m ** 2)
 ```
-- Notice how `calculate_bmi` **only calculates and returns** the number—it doesn't call `input()` or `print()`. That makes it reusable everywhere!
+- Notice how `calculate_bmi` **only calculates and returns** the number—it doesn't call `input()` or `print()`. Pure calculation functions are easy to reuse inside data pipelines and unit tests!
 
 ### 3. Examples
 
@@ -377,12 +378,13 @@ print(f"22°C is {temp_f:.1f}°F ({describe_weather(temp_f)})")
 
 ---
 
-## Topic 6: Flexible Arguments (`*args`, `**kwargs`) & `lambda`
+## Topic 6: Flexible Arguments (`*args`, `**kwargs`), `lambda` & Intro to Recursion
 
 ### 1. Simple Explanation & Real-World Analogy
 - **`*args` (Any Number of Positional Arguments):** Think of a shopping basket—whether a customer drops in 1 item or 8 items, `*args` gathers all of them so you can loop over them with `for`. *(You've already used a function like this: `print("a", "b", "c")` accepts any number of items!)*
-- **`**kwargs` (Any Number of Keyword Arguments):** Gathers extra `name=value` pairs (like optional profile tags `role="Admin", city="Rome"`).
-- **`lambda` (One-Line Throwaway Function):** A tiny shortcut for a simple 1-expression calculation when writing a full `def` feels too heavy (most useful later when sorting data in Module 04+).
+- **`**kwargs` (Any Number of Keyword Arguments):** Gathers extra `name=value` pairs—heavily used in AI/ML libraries for flexible **hyperparameters** (`train_model(lr=0.001, epochs=10, batch_size=32)`).
+- **`lambda` (One-Line Throwaway Function):** A tiny shortcut for a simple 1-expression calculation when writing a full `def` feels too heavy (especially handy as `key=` functions when sorting data in Module 04+).
+- **Recursion (A Function Calling Itself):** Like Russian nesting dolls—each call shrinks the problem by one step until it hits a **base case** (the smallest doll that stops the recursion).
 
 ### 2. Syntax & How the Logic Works
 
@@ -395,16 +397,22 @@ def sum_all(*numbers):
     return total
 
 # 2. **kwargs collects extra keyword (key=value) arguments
-def print_profile(username, **details):
-    print(f"User: {username}")
-    for key, value in details.items():   # Loops over each key=value pair passed in
+def log_hyperparams(model_name, **hyperparams):
+    print(f"Model: {model_name}")
+    for key, value in hyperparams.items():   # Loops over each key=value pair passed in
         print(f"  {key}: {value}")
 
 # 3. lambda: lambda <params>: <single_expression> (implicitly returns the result!)
 double = lambda x: x * 2
+
+# 4. Recursion: ALWAYS needs a base case (stop condition) + smaller recursive step!
+def factorial(n: int) -> int:
+    if n <= 1:                      # Base case -> stops calling itself!
+        return 1
+    return n * factorial(n - 1)     # Recursive step -> shrinks n toward 1
 ```
 
-> **Note:** The `*` and `**` stars are the magic syntax—`args` and `kwargs` are just naming conventions (so `*numbers` or `**details` works the exact same way!).
+> **Note:** The `*` and `**` stars are the magic syntax—`args` and `kwargs` are just naming conventions (so `*numbers` or `**hyperparams` works the exact same way!). For recursion, if a problem is just counting cleanly (like `factorial`), a `for` loop is usually faster and safer in Python—recursion shines later on trees and nested JSON!
 
 ### 3. Examples
 
@@ -416,34 +424,43 @@ def sum_all(*numbers):
         total += n
     return total
 
-def show_badge(name, **info):
-    print(f"[{name}]")
-    for label, val in info.items():
-        print(f" - {label}: {val}")
+def log_hyperparams(model_name, **hyperparams):
+    print(f"[{model_name}]")
+    for param, val in hyperparams.items():
+        print(f" - {param}: {val}")
 
 print("Sum of 2 nums:", sum_all(10, 20))
 print("Sum of 4 nums:", sum_all(1, 2, 3, 4))
-show_badge("Aarav", track="Python", module=3)
+log_hyperparams("LinearNet", lr=0.001, epochs=10, batch_size=32)
 ```
 **Output:**
 ```text
 Sum of 2 nums: 30
 Sum of 4 nums: 10
-[Aarav]
- - track: Python
- - module: 3
+[LinearNet]
+ - lr: 0.001
+ - epochs: 10
+ - batch_size: 32
 ```
 
-#### Example 2 (`lambda` vs. `def`)
+#### Example 2 (`lambda` & Tracing Recursion)
 ```python
 # Quick one-line lambda expression
-square = lambda n: n ** 2
+relu = lambda x: x if x > 0 else 0   # A real neural-network activation function!
+print("ReLU(-3):", relu(-3), "| ReLU(5):", relu(5))
 
-print(square(6))   # 36
+# Recursion trace for factorial(4): 4 * factorial(3) -> 4 * 3 * 2 * 1 = 24
+def factorial(n: int) -> int:
+    if n <= 1:
+        return 1
+    return n * factorial(n - 1)
+
+print("4! =", factorial(4))
 ```
 **Output:**
 ```text
-36
+ReLU(-3): 0 | ReLU(5): 5
+4! = 24
 ```
 *(Rule of thumb: if you plan to save a function into a variable name for reuse, prefer a normal `def`—save `lambda` for quick inline helpers later on!)*
 
@@ -452,6 +469,8 @@ print(square(6))   # 36
    - A `lambda` can **only** hold a single expression, and it returns that expression's result automatically (writing `lambda x: return x * 2` is a `SyntaxError`).
 2. **Wrong parameter order when mixing normal params, `*args`, and `**kwargs`:**
    - Correct order in `def`: `(regular, default=1, *args, **kwargs)`.
+3. **Forgetting the base case in a recursive function:**
+   - Without a stopping condition, Python calls itself until it hits the safety limit (~1,000 calls) and crashes with `RecursionError: maximum recursion depth exceeded`.
 
 ---
 
@@ -465,7 +484,9 @@ print(square(6))   # 36
 | **`return` vs `print()`** | `return total` | `print()` shows text (`None` returned); `return` sends value back & exits immediately |
 | **Multiple Returns** | `return mins, secs` | Caller unpacks with `m, s = func(...)` |
 | **Scope (LEGB)** | Local -> Enclosing -> Global -> Built-in | Local variables vanish when the function finishes; avoid mutating globals |
-| **Flexible Args** | `def f(*args, **kwargs):` | `*args` loops over extra positional values; `**kwargs` captures extra `key=value` pairs |
+| **Type Hints & Docs** | `def scale(x: float) -> float:` + `"""..."""` | Self-documenting ML interfaces; checked by editors & Pydantic later |
+| **Flexible Args** | `def f(*args, **kwargs):` | `*args` loops over extra positional values; `**kwargs` captures extra `key=value` hyperparameters |
+| **Recursion** | Base case + smaller self-call | Always include a base case to prevent `RecursionError` |
 
 ---
 
@@ -506,3 +527,11 @@ print(square(6))   # 36
    - `reverse_number(n)` -> reverses the digits of a positive integer `n` (e.g., `1234` -> `4321`).
    - `is_palindrome_number(n)` -> calls `reverse_number(n)` to return `True` if `n` reads the same backward and forward (e.g., `1221` -> `True`, `1234` -> `False`).
    Ask the user for a positive integer and print its reversed number and whether it is a palindrome!
+
+#### AI / ML Bonus
+9. **AI / ML Bonus (Typed Metric & Hyperparameter Helpers):**
+   Write three small, type-hinted functions with docstrings:
+   - `predict_linear(x: float, weight: float = 2.0, bias: float = 0.5) -> float` -> returns `weight * x + bias`.
+   - `squared_error(y_true: float, y_pred: float) -> float` -> returns `(y_true - y_pred) ** 2`.
+   - `print_run_config(experiment_name: str, **hyperparams)` -> prints the experiment name and each `key = value` hyperparameter passed in.
+   Call all three together to evaluate a prediction for `x = 3.0` against `y_true = 7.0` and log your run config!

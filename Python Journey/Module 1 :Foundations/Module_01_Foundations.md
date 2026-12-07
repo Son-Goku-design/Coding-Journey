@@ -1,9 +1,9 @@
 # Module 01: Foundations — How Python Thinks, Variables, Data Types & Operators
 
-Welcome to **Module 01**! Before memorizing commands, your goal here is to build a mental model of **what Python is actually doing behind the scenes** every time it reads a line of your code.
+Welcome to **Module 01** of your **AI & ML Engineer Python Journey**! Before writing neural networks or data pipelines, your goal here is to build a rock-solid mental model of **what Python does behind the scenes** with memory labels, numeric types, and mathematical expressions.
 
 > **How to use this guide:**
-> Read each topic slowly, trace the dry-run tables on paper, and run the examples in your editor. Instead of putting 40+ separate assignment questions after every topic, this guide ends with a **short combined practice set** so we can practice Module 01 interactively together in chat! (Note: Everything in this module uses only Module 01 concepts—no `if` statements or loops needed yet!)
+> Read each topic slowly, trace the dry-run tables on paper, and run the examples in your editor (using `python3` or `uv run` — see [`uv_Setup_and_Starter_Guide.md`](../uv_Setup_and_Starter_Guide.md)). Everything here uses only Module 01 concepts—no `if` statements or loops needed yet!
 
 ---
 
@@ -259,7 +259,8 @@ middle_name = None   # NoneType (must start with capital N, no quotes)
 4. Sees exact capitalized keywords `True` or `False` (without quotes) -> creates a **`bool`**.
 5. Sees exact capitalized keyword `None` (without quotes) -> points to the special **`None`** object.
 
-> **Logic Note on Floats:** Computers store decimal numbers in binary (base 2), which means certain base-10 fractions like `0.1` cannot be represented with infinite exactness—just like `1/3` cannot be written finitely in base 10 (`0.3333...`). That's why `0.1 + 0.2` in Python gives `0.30000000000000004`! Keep that in mind whenever comparing decimals.
+> **AI / ML Foundation — Floating-Point Precision & Missing Values:**
+> Computers store decimal numbers in binary (base 2), so base-10 fractions like `0.1` cannot be stored with infinite exactness—that's why `0.1 + 0.2` gives `0.30000000000000004`! In AI/ML, probabilities, model weights, and loss values are almost always **`float`**, so never rely on exact `==` between computed floats—instead check closeness (`abs(a - b) < 1e-9`, or `math.isclose()` later). Also notice why **`None`** matters: it cleanly distinguishes a *missing feature value* from an actual `0` measurement!
 
 ### 3. Progressive Examples
 
@@ -579,6 +580,12 @@ Instead of writing `count = count + 1`, you can write:
    -> `True and True`
 5. `and` last: `True and True` -> **`True`**!
 
+> **AI / ML Foundation — Turning Math Formulas Into Code:**
+> Almost every ML formula starts from Module 01 arithmetic and careful parentheses:
+> - **Linear prediction (a single neuron!):** `y_pred = weight * x + bias`
+> - **Min-Max feature scaling (0 to 1 range):** `scaled = (x - x_min) / (x_max - x_min)` *(Without parentheses around the numerator and denominator, `/` runs first and breaks the formula!)*
+> - **Squared error (loss on 1 sample):** `squared_error = (y_true - y_pred) ** 2`
+
 ### 3. Progressive Examples
 
 #### Example 1 (Basic)
@@ -674,3 +681,5 @@ Allowed on ride: True
 5. **Logic Challenge (Arithmetic Swap + Modulo Clock / Leap Year):**
    - *(a)* Given `a = 5` and `b = 12`, swap their values using only `+` and `-` (no third variable and no `a, b = b, a`).
    - *(b)* Given `current_hour = 21` on a 0–23 clock, ask for `wait_hours` (`int`) and use `%` to compute the new hour.
+6. **AI / ML Bonus (Feature Scaling & Linear Prediction):**
+   Ask the user for a house size `sqft` (`float`, e.g. `1500`). Normalize it into `[0, 1]` using `min_sqft = 500.0` and `max_sqft = 3000.0` (`scaled = (sqft - min_sqft) / (max_sqft - min_sqft)`), then compute a simple linear price prediction `pred_price = 350_000 * scaled + 100_000`. Print both `scaled` (formatted to 4 decimals `:.4f`) and `pred_price` (formatted to 2 decimals `:.2f`).

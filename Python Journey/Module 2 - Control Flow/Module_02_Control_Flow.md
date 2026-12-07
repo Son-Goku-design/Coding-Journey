@@ -1,9 +1,9 @@
 # Module 02: Control Flow — Making Decisions & Repeating Actions
 
-Welcome to **Module 02**! In Module 01, every script ran in a straight line from the first line to the last. Here, you learn how to give your programs a **steering wheel** (`if` / `elif` / `else`) and an **engine for repetition** (`while` and `for`).
+Welcome to **Module 02** of your **AI & ML Engineer Python Journey**! In Module 01, every script ran straight top-to-bottom. Here, you give your programs a **steering wheel** (`if` / `elif` / `else`) and an **engine for repetition** (`while` and `for`)—the exact building blocks behind model decision thresholds, data filtering, and training loops.
 
 > **How to use this guide:**
-> Read each topic slowly, trace the dry-run tables on paper, and run the examples in your editor. Instead of putting 40+ assignment questions inside this file like Module 01, this guide ends with a **short combined practice set** so we can practice Module 02 interactively together in chat!
+> Read each topic slowly, trace the dry-run tables on paper, and run the examples in your editor (`python3` or `uv run`). At the end, practice with the combined exercises plus the AI/ML Bonus challenge!
 
 ---
 
@@ -211,6 +211,9 @@ else:
     print("Welcome!")
 ```
 
+> **AI / ML Connection — Threshold Classification:**
+> Classification models output continuous probabilities like `0.87` or `0.42`. Ordered `if / elif / else` thresholds convert those scores into decisions (e.g., `>= 0.80` -> `"Spam"`, `>= 0.40` -> `"Needs Review"`, `else` -> `"Safe"`).
+
 ### 3. Progressive Examples
 
 #### Example 1 (Basic)
@@ -312,6 +315,9 @@ After Pass 4 fails the condition, Python jumps down to `print("Workout complete!
 
 #### Sentinel-Controlled Loops
 A **sentinel** is a special stop value (like `"quit"`, `"done"`, or `-1`) that tells the loop when to finish. To avoid crashing on the sentinel value, read the first input *before* the loop and read the next input at the *end* of the loop body.
+
+> **AI / ML Connection — Convergence Loops:**
+> Optimization algorithms (like gradient descent) often use a `while` loop with a **dual stopping condition**: `while error > tolerance and step < max_steps:`. That stops as soon as the model is accurate enough *or* hits a safety cap so it never runs forever!
 
 ### 3. Progressive Examples
 
@@ -548,6 +554,13 @@ for row in range(1, 3):        # Outer loop: 1, then 2
 | 5 | `2` | `2` | `(2, 2)` | Inner advances to `col = 3` |
 | 6 | `2` | `3` | `(2, 3)` | Inner finishes -> Outer finishes! |
 
+> **AI / ML Connection — Training Epochs, Batches & Early Stopping:**
+> Every PyTorch training loop you write later is literally a nested loop with `break` and `continue`:
+> - **Outer loop:** iterates over **epochs** (`for epoch in range(1, num_epochs + 1):`)
+> - **Inner loop:** iterates over **mini-batches** inside each epoch (`for batch in range(1, num_batches + 1):`)
+> - **`continue`:** skips corrupted or empty data samples cleanly
+> - **`break`:** implements **early stopping** when validation loss stops improving!
+
 ### 3. Progressive Examples
 
 #### Example 1 (Basic)
@@ -645,3 +658,4 @@ for row in range(1, rows + 1):
 3. **Medium (`while ... else` + `break`):** Build a 3-attempt PIN checker (secret PIN = `"2468"`). If the user gets it right, print `"Unlocked!"` and `break`. If they use all 3 attempts without succeeding, let the `else` block print `"Account locked."`
 4. **Medium (Truthiness + `continue` + Sentinel):** Keep asking the user to type words to count how many valid words they entered. If they just press Enter (empty string `""`, Falsy!), print `"Empty input ignored"` and `continue`. If they type `"stop"`, `break` and print the total count.
 5. **Logic Challenge (Nested Loops + Loop `else`):** Ask the user for a limit (e.g., `20`), and print every **prime number** from `2` up to that limit using a nested loop (`for num in range(2, limit + 1):` with an inner divisor loop using `break` and `else`).
+6. **AI / ML Bonus (Simulated Training Loop with Early Stopping):** Start with `loss = 1.0`. Run a `for epoch in range(1, 21):` loop where each epoch multiplies `loss *= 0.8` and prints `f"Epoch {epoch}: loss = {loss:.4f}"`. If `loss < 0.15`, print `"Early stopping: target loss reached!"` and `break`. Attach a loop `else:` block that prints `"Max epochs reached without hitting target loss."`
