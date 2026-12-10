@@ -215,7 +215,7 @@ public class ConsoleInputExample {
 
 # 🛠️ Milestone 1 Checkpoint: Hands-On Exercises & Mini-Project
 
-Create your solution files inside `` (or paste your code in the chat) and submit them for review before we unlock **Milestone 2**!
+Create your solution files inside `src/main/java/milestone01` (or paste your code in the chat) and submit them for review before we unlock **Milestone 2**!
 
 ---
 

@@ -179,7 +179,7 @@ System.out.println(dayType);
 
 # 🛠️ Milestone 2 Checkpoint: Hands-On Exercises & Mini-Project
 
-Create your solution files in `` and submit them once you finish Milestone 1 & Milestone 2!
+Create your solution files in `src/main/java/milestone02` and submit them once you finish Milestone 1 & Milestone 2!
 
 ---
 

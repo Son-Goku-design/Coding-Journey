@@ -1,40 +1,48 @@
-# Python Journey: From Absolute Beginner to AI & ML Engineer
+# Python Journey: From Absolute Beginner to AI/ML Engineer & Data Scientist
 
-Welcome to your **Python to AI & ML Engineer Roadmap**! This curriculum starts from **zero prior coding experience** and takes you step-by-step from core Python logic all the way to building, evaluating, and deploying **Machine Learning models, Deep Learning networks, and Applied AI (LLM / RAG / Agent) systems**.
+Welcome to your **Python to AI/ML Engineer & Data Scientist Roadmap** — updated for the **current (2026+) and future job market**! This curriculum starts from **zero prior coding experience** and takes you step-by-step from core Python logic to **SQL & modern analytical engines (`Polars` + `DuckDB`), statistical experimentation (A/B testing), classical & explainable ML, Deep Learning & fine-tuning (`PyTorch` + `LoRA` + `ONNX`), Agentic AI (`RAG` + `MCP`), systematic Evals, and production MLOps**.
 
-Our focus stays consistent at every stage: **understand *how* and *why* the logic works**—from memory labels and loops in Module 01–02 to vectorized tensors, gradient descent, and production AI services in Modules 09–12.
+Our focus stays consistent at every stage: **understand *how* and *why* the logic works**—and move cleanly beyond toy notebooks into **reproducible, tested, production-ready systems**.
+
+> **Python + Java Synergy:** This Python track is your **primary career engine (~75–80% focus)** for Data Science, ML/DL, and Applied AI. See the root [`README.md`](../README.md) for how it pairs with [`Java Journey`](../Java%20Journey/00_Java_Journey_Roadmap.md) for enterprise JVM backends, streaming (Kafka/Spark), ONNX inference, and university coursework.
 
 ---
 
 ## How This Curriculum Works
 
-1. **Modules (`Module_XX_<Name>.md`):** Concise, practical study guides with plain-English analogies, execution traces, clean code examples, AI/ML connections, common mistakes, and difficulty-graded assignments (**Easy**, **Medium**, **Logic Challenges**).
-2. **Milestone Projects (5 Checkpoints):** After each major stage, you build a complete, portfolio-worthy project before leveling up.
-3. **Modern Environment Tooling (`uv`):** Use [`uv_Setup_and_Starter_Guide.md`](./uv_Setup_and_Starter_Guide.md) to manage Python versions, scripts, and project dependencies cleanly from day one.
+1. **Modules (`Module_XX_<Name>.md`):** Concise, practical study guides with plain-English analogies, execution traces, clean code examples, AI/ML & DS connections, common mistakes, and difficulty-graded assignments (**Easy**, **Medium**, **Logic Challenges**, **AI/ML Bonus**).
+2. **Milestone Projects (5 Checkpoints):** After each major stage, you build a complete, portfolio-worthy, Git-versioned project before leveling up.
+3. **Modern Environment Tooling (`uv`):** Use [`uv_Setup_and_Starter_Guide.md`](./uv_Setup_and_Starter_Guide.md) to manage Python versions, scripts, linters (`ruff`), and lockfile-reproducible projects cleanly from day one.
+4. **3 Career Specializations Covered (Shared Core + Role Capstone):**
+   - **Data Scientist:** SQL + DuckDB, Probability/Statistics, A/B Testing & Causal Thinking, EDA, Tabular ML + SHAP Explainability, Business Storytelling & Baseline APIs.
+   - **Machine Learning Engineer (MLE):** SWE rigor (Git/CI/Testing/Typing), PyTorch, Fine-Tuning (`LoRA`/Quantization), Inference Optimization (`vLLM`/`ONNX`), Feature Pipelines & MLOps.
+   - **Applied AI / Agent Engineer:** Async LLM APIs, Pydantic Structured Outputs, Hybrid RAG, Tool-Calling & **MCP (Model Context Protocol)**, Stateful Agents, Offline/Online Evals & Tracing.
 
 ---
 
 ## Curriculum Overview
 
-| Stage | Module / Milestone | Focus |
-| :--- | :--- | :--- |
-| **Stage 1: Core Python** | **Module 01: Foundations** | How Python thinks, variables, numeric/primitive types, float precision, I/O, operators |
-| **Stage 1: Core Python** | **Module 02: Control Flow** | Decisions (`if/elif/else`), thresholds, `while`/`for` loops, nested & early-stopping loops |
-| **Stage 1: Core Python** | **Module 03: Functions** | Reusable logic, parameters, `return`, LEGB scope, type hints preview, `*args`/`**kwargs`, `lambda`, recursion |
-| **Checkpoint 1** | **Milestone Project 1** | **Interactive Menu-Driven CLI Contact Book / Metric Calculator** |
-| **Stage 1: Core Python** | **Module 04: Core Data Structures & Algorithms Basics** | Strings & text prep, lists & 2D matrices, shallow vs. `deepcopy`, tuples, dicts, sets, **LIFO/FIFO (`deque`)**, **Big-O intuition**, comprehensions |
-| **Stage 2: Engineering** | **Module 05: File I/O, Data Formats & `uv` Tooling** | `pathlib`, TXT, CSV, JSON, **JSONL** (LLM datasets), `uv` projects, `.env` secrets |
-| **Checkpoint 2** | **Milestone Project 2** | **Persistent Dataset Cleaner & JSONL/CSV Explorer** |
-| **Stage 2: Engineering** | **Module 06: Error Handling, Debugging, Modules & Testing** | Tracebacks, `try/except`, `logging`, multi-file packages, `pytest`, **reproducibility & random seeds** |
-| **Stage 2: Engineering** | **Module 07: OOP for ML Systems** | Classes, encapsulation, inheritance vs. composition, **`__len__`/`__getitem__`/`__call__`** (PyTorch pattern), `@dataclass` configs |
-| **Checkpoint 3** | **Milestone Project 3** | **Pure-Python Mini ML Pipeline Framework (OOP + `pytest`)** |
-| **Stage 2: Engineering** | **Module 08: Pythonic, Streaming & Async Python** | Iterators, **generators (`yield`)** for large datasets, decorators, context managers, **type hints & Pydantic**, `asyncio` & `multiprocessing` |
-| **Stage 3: Data & ML** | **Module 09: Math & Scientific Python (`NumPy`, `Pandas`, `Polars`)** | Linear algebra & stats in code, `NumPy` vectorization/broadcasting, DataFrames, feature engineering, EDA plots (`Matplotlib`/`Seaborn`) |
-| **Stage 3: Data & ML** | **Module 10: Classical Machine Learning (`scikit-learn`)** | Train/val/test splits, preventing data leakage, `Pipeline`, regression/classification/clustering, metrics, cross-validation, tuning |
-| **Checkpoint 4** | **Milestone Project 4** | **End-to-End Tabular ML System** |
-| **Stage 4: Deep Learning & AI** | **Module 11: Deep Learning & PyTorch Engineering** | Tensors, GPU/MPS, autograd, `nn.Module`, `Dataset`/`DataLoader`, training loops, regularization, transfer learning & Hugging Face |
-| **Stage 4: Deep Learning & AI** | **Module 12: Applied AI (LLMs, RAG, Agents), Evals & MLOps** | LLM APIs, Pydantic structured outputs, embeddings & RAG, tool-calling agents, systematic evals, **FastAPI**, Docker & monitoring |
-| **Checkpoint 5** | **Milestone Project 5 (Capstone)** | **Production AI / ML Service (FastAPI + Docker + Eval Suite)** |
+| Stage | Module / Milestone | Focus | Status |
+| :--- | :--- | :--- | :---: |
+| **Stage 1: Core Python** | [**Module 01: Foundations**](./Module%201%20-%20Foundations/Module_01_Foundations.md) | How Python thinks, variables, primitive types, float precision, I/O, operators | Ready |
+| **Stage 1: Core Python** | [**Module 02: Control Flow**](./Module%202%20-%20Control%20Flow/Module_02_Control_Flow.md) | Decisions (`if/elif/else`), thresholds, `while`/`for` loops, nested & early-stopping loops | Ready |
+| **Stage 1: Core Python** | [**Module 03: Functions**](./Module%203%20-%20Functions/Module_03_Functions.md) | Reusable logic, parameters, `return`, LEGB scope, type hints preview, `*args`/`**kwargs`, `lambda`, recursion | Ready |
+| **Checkpoint 1** | **Milestone Project 1** | **Interactive Menu-Driven CLI Contact Book / Dataset Metric Calculator** | Project |
+| **Stage 1: Core Python** | [**Module 04: Core Data Structures & Complexity Basics**](./Module%204%20-%20Core%20Data%20Structures/Module_04_Core_Data_Structures.md) | Strings & text prep, lists & 2D matrices, shallow vs. `deepcopy`, tuples, dicts, sets, **LIFO/FIFO (`deque`)**, **Big-O intuition**, comprehensions | Ready |
+| **Stage 2: Software & Data Eng** | **Module 05: File I/O, Data Formats, `uv`, Git & CLI** | `pathlib`, CSV/JSON/**JSONL**/**Parquet**, `uv` projects, `.env` secrets, **Git workflows & Linux/Shell basics** | Upcoming |
+| **Checkpoint 2** | **Milestone Project 2** | **Persistent Dataset Cleaner & JSONL/CSV Explorer (`uv` + Git)** | Project |
+| **Stage 2: Software & Data Eng** | **Module 06: Errors, Debugging, Packages, Testing & Code Quality** | Tracebacks, `try/except`, `logging`, packages, `pytest`, **reproducibility/seeds**, **`ruff` & static typing (`mypy`/`pyright`)** | Upcoming |
+| **Stage 2: Software & Data Eng** | **Module 07: OOP for ML Systems** | Classes, encapsulation, inheritance vs. composition, **`__len__`/`__getitem__`/`__call__`** (PyTorch pattern), `@dataclass`, `Protocol`/`ABC` | Upcoming |
+| **Checkpoint 3** | **Milestone Project 3** | **Pure-Python Mini ML Pipeline Framework (OOP + `pytest` + `ruff`)** | Project |
+| **Stage 2: Software & Data Eng** | **Module 08: Pythonic, Streaming & Async Python** | Iterators, **generators (`yield`)** for large datasets, decorators, context managers, **Pydantic v2**, **`asyncio` + `httpx`** & `multiprocessing` | Upcoming |
+| **Stage 3: Data Science & Classical ML** | **Module 09: Math in Code & Modern Scientific Python (`NumPy`, `Pandas`, `Polars`, EDA)** | Linear algebra & calculus intuition in `NumPy`, `Pandas` & **Arrow-backed `Polars`** lazy DataFrames, EDA (`Matplotlib`/`Seaborn`/`Plotly`), Notebooks (`Jupyter`/`Marimo`) -> `.py` scripts | Upcoming |
+| **Stage 3: Data Science & Classical ML** | **Module 10: SQL (`PostgreSQL` & `DuckDB`), Statistics & Experimentation (A/B Testing)** | **SQL** (CTEs, Window Functions, Joins, Tuning), local SQL on Parquet/JSONL via **`DuckDB`**, Probability, Hypothesis Testing, Confidence Intervals, **A/B Testing & Causal Intuition** | Upcoming |
+| **Stage 3: Data Science & Classical ML** | **Module 11: Classical ML, Time Series & Explainability (`scikit-learn`, `XGBoost`, `SHAP`)** | Leak-free `Pipeline`/`ColumnTransformer`, Supervised/Unsupervised, **Gradient Boosted Trees (`XGBoost`/`LightGBM`)**, **Time-Series temporal splits**, Metrics, `Optuna`, **SHAP & Fairness** | Upcoming |
+| **Checkpoint 4** | **Milestone Project 4** | **End-to-End Tabular ML & Analytics System (SQL/DuckDB + Polars + GBDT + SHAP)** | Project |
+| **Stage 4: Deep Learning, Applied AI & MLOps** | **Module 12: Deep Learning, PyTorch Engineering & Fine-Tuning** | Tensors, CUDA/MPS, autograd/backprop, `nn.Module`, `DataLoader`, Transformers & Multimodal intuition, Hugging Face, **PEFT/LoRA & Quantization**, **ONNX Export** (Java bridge!) | Upcoming |
+| **Stage 4: Deep Learning, Applied AI & MLOps** | **Module 13: Applied AI — LLMs, Hybrid RAG, Agents & MCP** | Async LLM APIs, Pydantic structured outputs, Embeddings & Hybrid Vector Search (`pgvector`/Qdrant), Reranking, **Model Context Protocol (MCP)**, **Stateful/Graph Agents**, Context Engineering & Guardrails | Upcoming |
+| **Stage 4: Deep Learning, Applied AI & MLOps** | **Module 14: Evals, Observability, MLOps & Production Deployment** | Golden JSONL **Evals** (code + LLM-as-a-Judge), **Tracing (`Langfuse`/`MLflow`/OTel)**, **`FastAPI`**, **`vLLM`/`ONNX`**, **Docker**, **CI/CD (GitHub Actions)**, Drift Monitoring & **EU AI Act Governance** | Upcoming |
+| **Checkpoint 5** | **Milestone Project 5 (Capstone)** | **Production AI / ML / Data Science Capstone (3 Career Tracks)** | Capstone |
 
 ---
 
@@ -47,6 +55,8 @@ Our focus stays consistent at every stage: **understand *how* and *why* the logi
 ---
 
 ### Module 01: Foundations — How Python Thinks, Variables, Data Types & Operators
+*Study Guide:* [`Module_01_Foundations.md`](./Module%201%20-%20Foundations/Module_01_Foundations.md)
+
 **Goal:** Understand how Python reads instructions line by line, how values live in memory, how numbers behave in code, and how to turn math formulas into working Python expressions.
 
 **Topics & Sub-contents:**
@@ -75,6 +85,8 @@ How Python executes expressions, how memory labels and primitive types behave (i
 ---
 
 ### Module 02: Control Flow — Decisions, Loops & Training-Loop Logic
+*Study Guide:* [`Module_02_Control_Flow.md`](./Module%202%20-%20Control%20Flow/Module_02_Control_Flow.md)
+
 **Goal:** Teach your programs to branch on rules/thresholds and repeat operations automatically—the exact control structures behind data filtering and ML training loops.
 
 **Topics & Sub-contents:**
@@ -99,6 +111,8 @@ How to trace branching logic, choose between `for` and `while`, use `break`/`con
 ---
 
 ### Module 03: Functions — Reusable Logic, Scope & Functional Tools
+*Study Guide:* [`Module_03_Functions.md`](./Module%203%20-%20Functions/Module_03_Functions.md)
+
 **Goal:** Break complex workflows into small, pure, testable functions—the building blocks of preprocessing pipelines, evaluation metrics, and model code.
 
 **Topics & Sub-contents:**
@@ -133,6 +147,8 @@ How to architect modular programs out of clean, typed, documented functions, man
 ---
 
 ### Module 04: Core Data Structures, Strings, Stacks/Queues & Complexity Basics
+*Study Guide:* [`Module_04_Core_Data_Structures.md`](./Module%204%20-%20Core%20Data%20Structures/Module_04_Core_Data_Structures.md)
+
 **Goal:** Master Python's core collections, copying rules, LIFO/FIFO access patterns, and Big-O lookup trade-offs—critical for text preprocessing, feature representation, and ML engineering interviews.
 
 **Topics & Sub-contents:**
@@ -166,39 +182,40 @@ How to pick the right data structure for speed and safety, handle nested copies 
 
 ---
 
-### Module 05: File Handling, Data Formats & Modern Environment Tooling (`uv`)
-**Goal:** Read and write real datasets on disk safely (including LLM-standard JSONL), manage isolated Python environments with `uv`, and keep API secrets out of source code.
+### Module 05: File Handling, Data Formats, Modern Tooling (`uv`), Git & CLI Basics
+**Goal:** Read and write real datasets safely (CSV, JSON, JSONL, Parquet), manage isolated Python environments with `uv`, keep API secrets out of Git, and master core Git + terminal workflows expected of every AI/ML Engineer and Data Scientist.
 
 **Topics & Sub-contents:**
 1. **Paths & Safe File I/O**
    - Relative vs. absolute paths with `pathlib.Path`
    - `open()` modes (`"r"`, `"w"`, `"a"`, `"x"`), UTF-8 encoding, and why `with` context managers prevent file leaks
-   - Reading line-by-line (memory-safe) vs. `.read()`
-2. **Tabular & Structured Formats: CSV, JSON & JSONL**
+   - Streaming line-by-line (memory-safe) vs. `.read()`
+2. **Tabular, Nested & Columnar Formats: CSV, JSON, JSONL & Parquet**
    - Reading/writing CSV datasets with `csv.DictReader` / `csv.DictWriter`
    - Serializing structured configs & records with `json.load()` / `json.dump()` (`indent=2`)
-   - **AI/ML Foundation:** **JSONL (JSON Lines)**—one JSON object per line, the industry standard for LLM fine-tuning, eval datasets, and streaming logs
+   - **AI/ML Foundation:** **JSONL (JSON Lines)** (standard for LLM fine-tuning, eval datasets, and streaming logs) and conceptual intro to **Apache Parquet** (compressed columnar storage used across modern analytics & ML)
 3. **Modern Python Project Management with `uv`**
    - Initializing projects (`uv init`), `pyproject.toml`, lockfiles (`uv.lock`), adding packages (`uv add`), syncing (`uv sync`), and running isolated scripts (`uv run`)
-4. **Configuration & Secrets Management**
-   - Why you **never** hardcode API keys in `.py` files
-   - Loading secrets via `os.environ` and `.env` files + `.gitignore` discipline
+4. **Configuration, Secrets & Git/Shell Discipline**
+   - Why you **never** hardcode API keys or commit large datasets/model weights
+   - Loading secrets via `os.environ`, `.env` files (`python-dotenv`), and strict `.gitignore` rules
+   - **Job-Market Essentials:** Git branches, clean commits, pull requests, resolving merge conflicts, and basic Linux/macOS shell commands (`grep`, `head`, `wc -l`, pipes, `curl`) for inspecting raw data files fast
 
 **By the end of Module 05, you will understand:**
-How to work with real TXT/CSV/JSON/JSONL datasets safely, structure reproducible `uv` projects, and handle API keys securely.
+How to work with real TXT/CSV/JSON/JSONL datasets safely, structure reproducible `uv` projects, handle secrets securely, and collaborate cleanly with Git and the terminal.
 
 ---
 
 ### >>> MILESTONE PROJECT 2: Persistent Dataset Cleaner & JSONL/CSV Explorer
-*(Unlocked after Modules 04–05: Core Data Structures, File I/O, JSONL, and `uv`)*
+*(Unlocked after Modules 04–05: Core Data Structures, File I/O, JSONL, `uv`, and Git)*
 
-- **Goal:** Build a `uv`-managed CLI utility that loads a messy CSV or JSONL dataset, deduplicates records, normalizes text fields, filters rows by criteria, computes summary stats (counts, missing-value report, averages), and exports clean JSONL/CSV output.
-- **Logic Focus:** Modeling records with dicts/sets, streaming files safely with `pathlib` + `with`, and keeping transformations clean and repeatable.
+- **Goal:** Build a `uv`-managed, Git-versioned CLI utility that loads a messy CSV or JSONL dataset, deduplicates records, normalizes text fields, filters rows by criteria, computes summary stats (counts, missing-value report, averages), and exports clean JSONL/CSV output.
+- **Logic Focus:** Modeling records with dicts/sets, streaming files safely with `pathlib` + `with`, `.env` config discipline, and keeping transformations deterministic and repeatable.
 
 ---
 
-### Module 06: Error Handling, Debugging, Modules, Logging & Testing (`pytest`)
-**Goal:** Write resilient, reproducible engineering code that catches bad data cleanly, logs diagnostics properly, and verifies logic automatically with `pytest`.
+### Module 06: Error Handling, Debugging, Packages, Testing (`pytest`) & Code Quality
+**Goal:** Write resilient, reproducible engineering code that catches bad data cleanly, logs diagnostics properly, enforces code quality automatically, and verifies logic with `pytest`.
 
 **Topics & Sub-contents:**
 1. **Errors, Tracebacks & Targeted Exception Handling**
@@ -207,21 +224,22 @@ How to work with real TXT/CSV/JSON/JSONL datasets safely, structure reproducible
 2. **Debugging & Structured Logging**
    - Hypothesis-driven debugging, `f"{var=}"`, IDE breakpoints & `pdb`
    - Using Python's `logging` module (`INFO`, `WARNING`, `ERROR`) instead of scattered `print()` statements
-3. **Modules, Packages & Repo Layout**
+3. **Modules, Packages & Production Repo Layout**
    - Multi-file organization (`src/`, `tests/`), imports & aliases, `if __name__ == "__main__":`, `__init__.py`
-4. **Automated Testing with `pytest`**
-   - Assertions (`assert`), testing edge cases & floating-point results (`pytest.approx`), `pytest.raises`, fixtures, and mocking external calls (`unittest.mock`)
+4. **Automated Testing with `pytest` & Code Quality Tooling**
+   - Assertions (`assert`), edge cases & floating-point results (`pytest.approx`), `pytest.raises`, fixtures, and mocking external calls (`unittest.mock`)
+   - **2026+ SWE Standard:** Linting/formatting with **`ruff`** and static type checking with **`mypy` / `pyright`** (plus `pre-commit` hooks)
 5. **Reproducibility & Standard Library Essentials**
    - **AI/ML Foundation:** Controlling randomness with `random.seed()` so experiments are repeatable
-   - `math`, `statistics`, `datetime`, `argparse` for CLI experiment flags
+   - `math`, `statistics`, `datetime`, `argparse` / `typer` for clean CLI experiment flags
 
 **By the end of Module 06, you will understand:**
-How to prevent silent failures on messy data, organize multi-file Python packages, debug methodically, and back your code with fast automated `pytest` tests.
+How to prevent silent failures on messy data, organize multi-file Python packages, enforce lint/type cleanliness with `ruff` & `mypy`, and back your code with fast automated `pytest` tests.
 
 ---
 
 ### Module 07: Object-Oriented Programming (OOP) for ML Systems
-**Goal:** Master OOP through the exact patterns used inside `scikit-learn` estimators, PyTorch `Dataset` / `nn.Module` classes, and production AI services.
+**Goal:** Master OOP through the exact patterns used inside `scikit-learn` estimators, PyTorch `Dataset` / `nn.Module` classes, and production AI services—and see how they map directly to Java OOP.
 
 **Topics & Sub-contents:**
 1. **Classes, Instances & State**
@@ -229,16 +247,17 @@ How to prevent silent failures on messy data, organize multi-file Python package
    - Instance methods, `@classmethod`, `@staticmethod`
 2. **Encapsulation & Validation**
    - Protecting invariants (`_internal` conventions, `@property` & setters)
-3. **Inheritance, Polymorphism & Composition**
+3. **Inheritance, Polymorphism, Composition & Interfaces (`ABC` / `Protocol`)**
    - Parent/child classes, `super()`, method overriding (e.g., inheriting from `nn.Module` or base `Estimator`)
    - **Composition over Inheritance** ("has-a" pipelines combining a tokenizer + model + retriever)
+   - **Java-to-Python Bridge:** `abc.ABC` (`@abstractmethod`) and `typing.Protocol` (Python's equivalent of Java's `abstract class` and `interface`!)
 4. **ML-Critical Dunder (Special) Methods**
    - `__repr__` & `__str__` for clear debugging
    - **`__len__` & `__getitem__`** (how PyTorch `Dataset` enables indexing and `len(ds)`)
    - **`__call__`** (making an object callable like a function: `output = model(x)`!)
    - `__eq__`, `__lt__`
 5. **Configuration & Data Containers with `@dataclass`**
-   - Clean, typed experiment/hyperparameter configs (`@dataclass` with defaults and `frozen=True`)
+   - Clean, typed experiment/hyperparameter configs (`@dataclass` with defaults and `frozen=True` — Python's counterpart to Java `record`s!)
 
 **By the end of Module 07, you will understand:**
 How real ML libraries design classes, why `model(x)` and `dataset[i]` work under the hood, and how to separate core ML logic from CLI/API code.
@@ -246,169 +265,225 @@ How real ML libraries design classes, why `model(x)` and `dataset[i]` work under
 ---
 
 ### >>> MILESTONE PROJECT 3: Pure-Python Mini ML Pipeline Framework
-*(Unlocked after Modules 06–07: Error Handling, Packages, `pytest`, and OOP)*
+*(Unlocked after Modules 06–07: Error Handling, Packages, `pytest`, `ruff`, and OOP)*
 
 - **Goal:** Architect a mini `scikit-learn`/PyTorch-style library in pure Python featuring:
   - A `Dataset` class implementing `__len__` and `__getitem__`
   - A `MinMaxScaler` class implementing `.fit(data)` and `.transform(data)` (raising custom `NotFittedError` if called out of order!)
-  - A `LinearModel` class implementing `__call__(x)` and configurable via `@dataclass`
-  - Logging, JSON config loading, and a full `pytest` test suite.
+  - A `LinearModel` class implementing `__call__(x)` and configurable via `@dataclass(frozen=True)`
+  - Structured logging, JSON config loading, `ruff` + `mypy` checks, and a full `pytest` test suite.
 
 ---
 
 ### Module 08: Pythonic, Memory-Efficient & Async Python
-**Goal:** Master the advanced Python features that separate script writers from production AI/ML engineers: streaming huge datasets with generators, validating LLM outputs with Pydantic, and parallelizing slow I/O & CPU tasks.
+**Goal:** Master the advanced Python features that separate script writers from production AI/ML engineers: streaming huge datasets with generators, validating LLM outputs with Pydantic v2, and parallelizing slow I/O & CPU tasks.
 
 **Topics & Sub-contents:**
 1. **First-Class Functions, Closures & Decorators**
    - Functions as objects, closures, `@decorator` syntax, `functools.wraps`
-   - Practical AI/ML decorators: `@timer`, `@retry` (for flaky LLM/HTTP APIs), `@functools.lru_cache`
+   - Practical AI/ML decorators: `@timer`, `@retry` with exponential backoff (for flaky LLM/HTTP APIs), `@functools.lru_cache`
 2. **Iterators & Generators (`yield`) for Large-Scale Data**
    - Iteration protocol (`__iter__`, `__next__`, `StopIteration`)
    - **AI/ML Foundation:** Lazy evaluation with `yield` and generator expressions—streaming multi-GB datasets & mini-batches without running out of RAM
 3. **Context Managers (`with`)**
    - `__enter__` / `__exit__` and `@contextlib.contextmanager`
-   - **AI/ML Foundation:** How patterns like `with torch.no_grad():` and temporary timers work under the hood
+   - **AI/ML Foundation:** How patterns like `with torch.no_grad():` and temporary resource/timer scopes work under the hood
 4. **Pythonic Helpers & `collections`**
    - `enumerate()`, `zip()`, `any()`, `all()`, `sorted(..., key=...)`
    - `Counter`, `defaultdict`, `deque`, `itertools` (batching with `itertools.batched`)
-5. **Type Hinting & Data Validation with `Pydantic`**
+5. **Type Hinting & Data Validation with `Pydantic` v2**
    - Static types (`list[float]`, `dict[str, Any]`, `str | None`, `Callable`, `Protocol`)
-   - **AI/ML Foundation:** Validating configs, API payloads, and structured LLM JSON outputs with **`Pydantic` `BaseModel`**
-6. **Concurrency & Parallelism (`asyncio`, `threading`, `multiprocessing`)**
-   - I/O-bound vs. CPU-bound tasks and the GIL
-   - **`asyncio` (`async`/`await`, `asyncio.gather`)** for making dozens of concurrent LLM/REST API calls fast
+   - **AI/ML Foundation:** Validating configs, FastAPI payloads, and structured LLM JSON outputs with **`Pydantic` `BaseModel`** & `Field` constraints
+6. **Concurrency & Parallelism (`asyncio`, `httpx`, `threading`, `multiprocessing`)**
+   - I/O-bound vs. CPU-bound tasks and the GIL (plus awareness of modern free-threaded Python builds)
+   - **`asyncio` (`async`/`await`, `asyncio.gather`, semaphores for rate limits) + `httpx.AsyncClient`** for making dozens of concurrent LLM/REST API calls fast
    - **`multiprocessing` / `concurrent.futures`** for parallel CPU data preprocessing
 
 **By the end of Module 08, you will understand:**
-How to stream huge datasets lazily, validate messy inputs with Pydantic, write retry/timing decorators, and speed up both API-heavy and CPU-heavy Python pipelines.
+How to stream huge datasets lazily, validate messy inputs and LLM schemas with Pydantic v2, write retry/timing decorators, and speed up both API-heavy and CPU-heavy Python pipelines.
 
 ---
 
-### Stage 3: Scientific Computing & Classical Machine Learning
+### Stage 3: Data Science, SQL, Statistics & Classical Machine Learning
 
 ---
 
-### Module 09: Math Intuition & Scientific Computing (`NumPy`, `Pandas`/`Polars`, Visualization)
-**Goal:** Move from slow Python loops to fast, vectorized numerical computing and learn to explore, clean, and engineer features from real-world tabular datasets.
+### Module 09: Math in Code & Modern Scientific Computing (`NumPy`, `Pandas`, `Polars`, EDA)
+**Goal:** Move from slow Python loops to fast, vectorized numerical computing, build practical linear algebra/calculus intuition in code, and master modern DataFrame engineering with **both `Pandas` and Apache Arrow–backed `Polars`**.
 
 **Topics & Sub-contents:**
-1. **NumPy & Vectorized Computing**
+1. **NumPy & Vectorized Linear Algebra in Code**
    - `ndarray` creation, `dtype`, `shape`, reshaping, indexing, slicing, boolean masks
    - **Vectorization & Broadcasting:** Why NumPy runs 50–100× faster than Python `for` loops
-   - **Core ML Math in Code:** Vectors, matrices, dot products (`@`), norms, cosine similarity, mean/variance/std, random sampling (`np.random.default_rng`)
-2. **Tabular Data Engineering with `Pandas` (and `Polars` Intro)**
-   - `Series` & `DataFrame`, reading CSV/Parquet/JSON
-   - Selecting (`.loc` / `.iloc`), filtering, handling missing data (`NaN`), duplicates, data types
-   - Aggregations (`.groupby()`), merging/joining tables, datetime features, vectorized feature engineering
-   - Intro to **`Polars`** for fast, memory-efficient lazy DataFrames on large datasets
-3. **Data Visualization & Exploratory Data Analysis (EDA)**
-   - `Matplotlib` & `Seaborn`: distributions (histograms, boxplots), scatter plots, correlation heatmaps, training/validation loss curves
-   - Spotting outliers, class imbalance, skewed features, and target leakage visually
+   - **ML Math Foundations in Code:** Vectors, matrices, dot products (`@`), norms ($L_1$/$L_2$), cosine similarity, projections, numerical gradients (finite differences -> calculus intuition for backprop), reproducible RNG (`np.random.default_rng`)
+2. **Modern Tabular Data Engineering: `Pandas` & `Polars`**
+   - **`Pandas` (Industry Legacy & Ecosystem Standard):** `Series` & `DataFrame`, reading CSV/Parquet/JSON, `.loc`/`.iloc`, handling `NaN`/duplicates/dtypes, `.groupby()`, joins/merges, datetime features
+   - **`Polars` (2026+ High-Performance Default):** Built on Apache Arrow, multi-threaded execution, **LazyFrames (`.scan_parquet()` -> query optimization -> `.collect()`)**, expressions API—handling multi-GB tables effortlessly on a laptop
+3. **Data Visualization, EDA & Notebook-to-Production Discipline**
+   - `Matplotlib`, `Seaborn`, and interactive charts (`Plotly`) for distributions, boxplots, scatter plots, correlation heatmaps, class imbalance, and loss curves
+   - Spotting outliers, skewed features, missingness patterns (MCAR/MAR/MNAR), and target leakage visually
+   - **Engineering Discipline:** Using **Jupyter / Marimo** notebooks for exploration, then refactoring reusable transformations into tested `.py` modules
 
 **By the end of Module 09, you will understand:**
-How ML represents data as vectors/matrices/tables, how to compute linear algebra & statistics in NumPy, and how to turn raw messy tables into clean, model-ready features.
+How ML represents data as vectors/matrices/tables, how to write fast vectorized NumPy and lazy Polars/Pandas pipelines, and how to run structured Exploratory Data Analysis without trapping production logic in messy notebooks.
 
 ---
 
-### Module 10: Classical Machine Learning (`scikit-learn`)
-**Goal:** Master the complete end-to-end supervised and unsupervised ML workflow—with strict engineering discipline around evaluation and preventing data leakage.
+### Module 10: SQL (`PostgreSQL` & `DuckDB`), Statistics & Experimentation (A/B Testing)
+**Goal:** Master the two pillars most frequently tested in **Data Scientist** interviews and essential for **ML Engineers**: **advanced analytical SQL** and **statistical inference / experimentation**.
+
+**Topics & Sub-contents:**
+1. **Analytical SQL Mastery (`PostgreSQL` & `DuckDB`)**
+   - Joins (`INNER`, `LEFT`, `ANTI`/`SEMI` patterns), `GROUP BY` + `HAVING`, `CASE WHEN`, NULL traps
+   - **Interview-Critical SQL:** **CTEs (`WITH`)**, **Window Functions** (`ROW_NUMBER()`, `RANK()`, `LAG()`/`LEAD()`, rolling `AVG() OVER (PARTITION BY ... ORDER BY ... ROWS BETWEEN ...)`), funnel/cohort/retention queries, and basic query plan intuition (`EXPLAIN`)
+   - **`DuckDB` in Python (The Modern Local Analytics Engine):** Running blazing-fast SQL directly over local CSV, JSONL, and multi-GB Parquet files—and seamlessly converting query results to `Polars` / `Pandas` / `NumPy`!
+2. **Probability & Inferential Statistics in Python (`scipy.stats`, `statsmodels`)**
+   - Key distributions (Normal, Bernoulli, Binomial, Poisson, Log-Normal), Central Limit Theorem, Bayes' Theorem intuition
+   - Point estimates vs. **Confidence Intervals** & **Bootstrapping** (non-parametric resampling in NumPy!)
+   - **Hypothesis Testing:** Null/alternative hypotheses, p-values (and what they do *and do not* mean!), Type I/II errors, t-tests, chi-square tests, Mann-Whitney U, multiple-testing correction (Bonferroni / Benjamini-Hochberg)
+3. **Experimentation (A/B Testing) & Causal Thinking**
+   - Designing an A/B test end-to-end: north-star & guardrail metrics, Minimum Detectable Effect (MDE), **power & sample-size calculation**, randomization unit, and **Sample Ratio Mismatch (SRM)** sanity checks
+   - Pitfalls: peeking problem, novelty/primacy effects, network interference, Simpson's paradox
+   - **Causal Inference Intuition:** Correlation vs. causation, confounders, selection bias, and awareness of observational methods (Difference-in-Differences, Propensity Score Matching)
+
+**By the end of Module 10, you will understand:**
+How to query large analytical datasets with production-grade SQL and DuckDB, design and evaluate rigorous A/B tests, and avoid statistical traps when making data-driven product or model decisions.
+
+---
+
+### Module 11: Classical Machine Learning, Time Series & Explainability (`scikit-learn`, `XGBoost`, `SHAP`)
+**Goal:** Master the complete end-to-end supervised, unsupervised, and time-series ML workflow—with strict discipline around preventing leakage, tuning models, and explaining predictions transparently.
 
 **Topics & Sub-contents:**
 1. **Core ML Workflow & Preventing Data Leakage**
    - Supervised (Regression, Classification) vs. Unsupervised (Clustering, Dimensionality Reduction)
-   - Train / Validation / Test splits & stratified splitting
-   - **Golden Rule:** Fit scalers/encoders/imputers **only on training data**, never on test data!
+   - Train / Validation / Test splits, **Stratified splits**, **Group splits** (preventing same user/entity across splits!), and **Temporal splits** (never leak future data into the past!)
+   - **Golden Rule:** Fit scalers/encoders/imputers **only on training folds**, never on validation/test data!
    - Bias-Variance tradeoff (Underfitting vs. Overfitting)
-2. **Clean Preprocessing with `Pipeline` & `ColumnTransformer`**
-   - Handling numerical (imputation + scaling) and categorical features (One-Hot / Ordinal encoding) inside leak-free `scikit-learn` Pipelines
+2. **Leak-Free Preprocessing with `Pipeline` & `ColumnTransformer`**
+   - Combining numerical imputation/scaling, categorical encoding (One-Hot, Ordinal, Target Encoding), and custom transformers inside `scikit-learn` `Pipeline`
 3. **Core Algorithms (How They Think & When to Use Each)**
-   - **Regression:** Linear Regression, Ridge/Lasso regularization
-   - **Classification:** Logistic Regression, k-NN, Decision Trees, Random Forests, **Gradient Boosted Trees (`XGBoost` / `LightGBM`)**
-   - **Unsupervised:** K-Means clustering, PCA (dimensionality reduction)
-4. **Evaluation Metrics That Actually Matter**
-   - Regression: MAE, MSE, RMSE, $R^2$
-   - Classification: Confusion Matrix, Accuracy (and why it lies on imbalanced data!), Precision, Recall, F1-Score, ROC-AUC, PR-AUC
-5. **Cross-Validation, Tuning & Model Persistence**
-   - k-Fold & Stratified k-Fold cross-validation
-   - Hyperparameter tuning (`GridSearchCV`, `RandomizedSearchCV`, intro to `Optuna`)
-   - Feature importance, error analysis, and saving/loading pipelines (`joblib`)
+   - **Linear & Regularized:** Linear Regression, Ridge ($L_2$) / Lasso ($L_1$), Logistic Regression
+   - **Tree & Ensemble Models (Tabular Kings):** Decision Trees, Random Forests, **Gradient Boosted Trees (`XGBoost`, `LightGBM`, `CatBoost`)**
+   - **Unsupervised:** K-Means, HDBSCAN/DBSCAN intuition, PCA & UMAP intuition
+   - **Time-Series Basics:** Trend/seasonality, lag & rolling features (computed safely without lookahead!), `TimeSeriesSplit`, MAE/MAPE/WAPE evaluation
+4. **Evaluation Metrics, Calibration & Error Analysis**
+   - Regression: MAE, MSE, RMSE, $R^2$, residual diagnostics
+   - Classification: Confusion Matrix, Precision, Recall, F1, **ROC-AUC vs. PR-AUC** (for rare-event/fraud/imbalanced classes!), **probability calibration** & threshold tuning tied to business cost
+5. **Cross-Validation, Tuning, Explainability (`SHAP`) & Persistence**
+   - Stratified/Group/TimeSeries k-Fold CV & hyperparameter optimization (`RandomizedSearchCV`, **`Optuna`**)
+   - **Explainability & Responsible AI:** Permutation importance, **`SHAP` values** (global & per-prediction explanations), slice-based error & fairness checks (essential for regulated EU/enterprise ML!)
+   - Saving/loading pipelines (`joblib`, `skops`) & preview of exporting models to **ONNX**
 
-**By the end of Module 10, you will understand:**
-How to build, validate, tune, and diagnose classical ML models properly without data leakage—and when simple gradient-boosted trees beat deep learning on tabular data.
-
----
-
-### >>> MILESTONE PROJECT 4: End-to-End Tabular ML System
-*(Unlocked after Modules 09–10: Scientific Python & Classical Machine Learning)*
-
-- **Goal:** Solve a real-world tabular prediction problem (e.g., customer churn, house pricing, or fraud detection) from raw CSV to saved model.
-- **Core Features:** Reproducible EDA notebook/script, leak-free `ColumnTransformer` + `Pipeline`, baseline vs. tuned tree models compared via cross-validation, clear metric & error analysis report, saved model artifact, and a CLI prediction script tested with `pytest`.
+**By the end of Module 11, you will understand:**
+How to build, validate, tune, explain, and diagnose classical and time-series ML models without leakage—and why well-engineered gradient-boosted trees still dominate structured tabular problems.
 
 ---
 
-### Stage 4: Deep Learning, Applied AI & Production MLOps
+### >>> MILESTONE PROJECT 4: End-to-End Tabular ML & Analytics System
+*(Unlocked after Modules 09–11: Scientific Python, SQL/DuckDB, Statistics & Classical ML)*
+
+- **Goal:** Solve a real-world tabular or forecasting problem (e.g., customer churn, credit risk, demand forecasting, or fraud detection) from raw data to an explained, tested model artifact.
+- **Core Features:**
+  - Feature extraction using **SQL + `DuckDB`** and fast transformations in **`Polars` / `Pandas`**
+  - Reproducible EDA + statistical checks (distributions, drift/leakage checks, significance tests)
+  - Leak-free `ColumnTransformer` + `Pipeline` comparing a linear baseline against tuned **`XGBoost`/`LightGBM`** via proper CV (Stratified, Group, or Temporal)
+  - **SHAP explainability**, slice error analysis, and a concise business impact summary
+  - Saved model artifact + CLI prediction script verified by `pytest`.
 
 ---
 
-### Module 11: Deep Learning & PyTorch Engineering
-**Goal:** Understand how neural networks learn from scratch and write clean, idiomatic PyTorch code—including fine-tuning pretrained models with Hugging Face.
+### Stage 4: Deep Learning, Applied AI (LLMs, RAG, Agents, MCP) & Production MLOps
+
+---
+
+### Module 12: Deep Learning, PyTorch Engineering & Fine-Tuning
+**Goal:** Understand how neural networks learn under the hood, write clean idiomatic PyTorch code, fine-tune open-weight pretrained models efficiently with **LoRA/QLoRA**, and export models to **ONNX** for cross-language production serving.
 
 **Topics & Sub-contents:**
 1. **PyTorch Tensors & Hardware Acceleration**
-   - Creating & reshaping tensors, NumPy interop, moving tensors & models to GPU (`cuda`) or Apple Silicon (`mps`)
-2. **How Neural Networks Learn (Autograd & Backpropagation)**
-   - Forward pass, loss functions (`MSELoss`, `CrossEntropyLoss`), activation functions (`ReLU`, `GELU`, `Sigmoid`, `Softmax`)
-   - Automatic differentiation (`requires_grad=True`, `.backward()`), gradient descent & optimizers (`SGD`, `AdamW`)
+   - Creating & reshaping tensors, NumPy interop, moving tensors & models cleanly to GPU (`cuda`) or Apple Silicon (`mps`)
+2. **How Neural Networks Learn (Autograd, Calculus & Backpropagation)**
+   - Forward pass, loss functions (`MSELoss`, `CrossEntropyLoss`, `BCEWithLogitsLoss`), activation functions (`ReLU`, `GELU`, `SiLU`, `Sigmoid`, `Softmax`)
+   - Chain rule & automatic differentiation (`requires_grad=True`, `.backward()`), gradient descent & optimizers (`SGD`, `AdamW`)
 3. **PyTorch Architecture & Data Pipelines**
    - Subclassing `nn.Module` (`__init__` + `forward`)
-   - Custom `Dataset` (`__len__`, `__getitem__`) & `DataLoader` (batching, shuffling, workers)
+   - Custom `Dataset` (`__len__`, `__getitem__`) & `DataLoader` (batching, shuffling, `collate_fn`, workers)
 4. **The Canonical Training & Evaluation Loop**
-   - Training step: `optimizer.zero_grad()` -> `preds = model(x)` -> `loss.backward()` -> `optimizer.step()`
-   - Validation step: `model.eval()` + `with torch.no_grad():`
-   - Regularization & diagnostics: Dropout, Weight Decay, Learning Rate Schedulers, Early Stopping, gradient clipping, saving/loading `state_dict`
-5. **Modern Deep Learning & Transfer Learning (Hugging Face)**
-   - Intuition behind CNNs (vision), **Embeddings**, and the **Transformer** architecture (self-attention)
-   - Loading, fine-tuning, and running inference with pretrained models via Hugging Face `transformers` & `datasets`
-
-**By the end of Module 11, you will understand:**
-How neural networks compute gradients and update weights, how to write bug-free PyTorch training loops, and how to leverage pretrained Transformer models instead of training from scratch.
-
----
-
-### Module 12: Applied AI (LLMs, RAG, Agents), Evaluation & MLOps Deployment
-**Goal:** Build reliable, evaluated LLM & ML applications and ship them as real, monitored production services.
-
-**Topics & Sub-contents:**
-1. **Working with LLM APIs & Structured Outputs**
-   - Tokenization, context windows, temperature, system vs. user prompts
-   - Calling LLM APIs asynchronously (`asyncio`), handling rate limits/retries/streaming
-   - Enforcing reliable **Structured JSON Outputs** using **Pydantic** schemas
-2. **Embeddings & RAG (Retrieval-Augmented Generation)**
-   - Semantic embeddings & cosine similarity search
-   - Building a RAG pipeline: document ingestion, chunking strategies, vector indexing/hybrid search, reranking, and grounded citations
-3. **Tool Calling & Agentic Workflows**
-   - Giving LLMs structured Python tools (function calling), ReAct-style loops, guardrails, max-step limits, and human-in-the-loop safety
-4. **Systematic AI / ML Evaluation (Evals)**
-   - Why "vibes" fail in production: building golden eval datasets (JSONL)
-   - Retrieval metrics (Recall@k, MRR), deterministic checks, LLM-as-a-Judge, latency & token cost tracking
-5. **Serving & MLOps Production Engineering**
-   - Exposing ML models & AI pipelines as HTTP APIs with **`FastAPI`** + Pydantic request/response schemas
-   - Packaging reproducible services with **Docker** (`Dockerfile` + `uv`)
-   - Experiment tracking (`MLflow` / Weights & Biases), model/prompt versioning, structured logging, and monitoring drift/errors
+   - Training step: `optimizer.zero_grad()` -> `preds = model(x)` -> `loss.backward()` -> gradient clipping -> `optimizer.step()`
+   - Validation step: `model.eval()` + `with torch.inference_mode():` (modern faster successor to `torch.no_grad()`)
+   - Regularization & diagnostics: Dropout, LayerNorm/BatchNorm, Weight Decay, LR Schedulers (warmup + cosine), Early Stopping, mixed precision (`bf16`/`fp16`), saving/loading `state_dict` / `safetensors`
+5. **Modern Architectures, Fine-Tuning (`PEFT/LoRA`) & Inference Bridge (`ONNX`)**
+   - Intuition behind CNNs (vision), **Dense Embeddings**, **Transformers** (self-attention, KV-cache intuition), and **Multimodal (Vision-Language)** models
+   - Hugging Face `transformers`, `datasets`, & `accelerate` for loading pretrained models
+   - **2026+ Practical Fine-Tuning:** Parameter-Efficient Fine-Tuning (**PEFT / LoRA / QLoRA**) and **Quantization (INT8 / INT4 / FP8)** so you can adapt open-weight models on realistic hardware
+   - **Python -> Java Production Bridge:** Exporting trained PyTorch / `scikit-learn` models to **`.onnx`** via `torch.onnx.export` / `skl2onnx` and verifying parity with `onnxruntime`!
 
 **By the end of Module 12, you will understand:**
-How to engineer grounded RAG systems and tool-using AI agents, measure their quality quantitatively with evals, and deploy ML/AI services cleanly via FastAPI and Docker.
+How neural networks compute gradients and update weights, how to write bug-free PyTorch training loops, how to fine-tune open-weight Transformers with LoRA instead of training from scratch, and how to export models cleanly to ONNX.
 
 ---
 
-### >>> MILESTONE PROJECT 5 (Capstone): Production AI / ML Service
-*(Unlocked after Modules 11–12: Deep Learning, Applied AI, Evals & MLOps)*
+### Module 13: Applied AI Engineering — LLMs, Hybrid RAG, Stateful Agents & MCP
+**Goal:** Engineer reliable, grounded LLM applications and autonomous tool-using agents built on modern open standards (**Pydantic structured outputs, Hybrid RAG, MCP, and stateful agent workflows**).
 
-- **Goal:** Ship a complete, documented, GitHub-ready AI or ML application end to end. Choose either track (or combine them):
-  - **Track A (Applied AI / LLM Engineer):** A **Domain-Specific RAG & Tool-Calling Assistant** backed by hybrid retrieval, Pydantic structured outputs, `asyncio` API calls, an automated JSONL eval suite measuring accuracy/latency/cost, served via `FastAPI` + `Docker`.
-  - **Track B (ML / Deep Learning Engineer):** A **Fine-Tuned PyTorch / Hugging Face Model Service** (e.g., text classifier or vision model) with reproducible training, experiment tracking, comprehensive test/eval metrics, served via `FastAPI` + `Docker`.
+**Topics & Sub-contents:**
+1. **Working with LLM APIs, Context Engineering & Structured Outputs**
+   - Tokenization, context windows, temperature, system prompts, prompt caching, latency/cost economics
+   - Calling LLM APIs asynchronously (`asyncio` + `httpx`), handling rate limits, retries, timeouts, and token streaming (SSE)
+   - Enforcing deterministic **Structured JSON Outputs** using **Pydantic v2** schemas (never fragile regex parsing!)
+2. **Embeddings, Vector Databases & Production Hybrid RAG**
+   - Semantic embeddings, cosine similarity, dense vs. sparse (`BM25`) retrieval
+   - Building a production RAG pipeline: document ingestion/parsing, semantic/hierarchical chunking, vector stores (`pgvector`, Qdrant, LanceDB, or Chroma), **hybrid search + Reciprocal Rank Fusion (RRF) + cross-encoder reranking**, and grounded citations
+3. **Tool Calling & the Model Context Protocol (MCP)**
+   - Function/tool calling schemas, input validation, error recovery when tools fail
+   - **2026+ Open Standard — MCP (Model Context Protocol):** Understanding MCP architecture (Hosts, Clients, Servers — Tools, Resources, Prompts), building a Python MCP server to securely expose databases/APIs to any compatible AI model or IDE
+4. **Stateful Agentic Workflows & Guardrails**
+   - Moving beyond linear chains to **stateful / graph-based agents** (state, short/long-term memory, routing, reflection, human-in-the-loop approvals — e.g., `LangGraph` or clean custom state machines)
+   - **Production Safety & Guardrails:** Max-step & token-budget caps, prompt-injection defense, PII redaction, least-privilege tool permissions, and graceful fallbacks
+
+**By the end of Module 13, you will understand:**
+How to engineer grounded hybrid RAG pipelines, expose tools cleanly via MCP, orchestrate bounded stateful agents with structured outputs, and protect AI apps against real-world failure modes.
 
 ---
 
-*Roadmap ready! Open any Module guide (`Module_01_Foundations.md` through `Module_04_Core_Data_Structures.md`) or ask for the next module whenever you're ready.*
+### Module 14: Evals, Observability, MLOps & Production Deployment
+**Goal:** Turn models and AI agents into trustworthy, observable, continuously tested production services that meet real enterprise engineering and compliance expectations.
+
+**Topics & Sub-contents:**
+1. **Systematic AI & ML Evaluation (Evals — The New Unit Tests)**
+   - Why "vibes" fail in production: curating golden eval datasets (JSONL) and synthetic edge cases
+   - Retrieval metrics (`Recall@k`, `Precision@k`, `MRR`, `NDCG`)
+   - Code-based deterministic graders (schema validity, tool-call accuracy, latency/cost assertions) + **LLM-as-a-Judge** rubrics (groundedness, faithfulness, hallucination checks) calibrated against human labels
+2. **Observability, Tracing & Experiment Tracking**
+   - Experiment & artifact tracking (**`MLflow`** / Weights & Biases) for datasets, parameters, prompts, and models
+   - **Online AI Tracing (`Langfuse` / `Arize Phoenix` / `MLflow Tracing` / OpenTelemetry):** Tracing multi-step RAG & agent spans, token usage, latency percentiles (`p50`/`p95`), cost-per-request, and failure clustering
+3. **High-Performance Model & AI Serving**
+   - Exposing ML models & AI workflows as async HTTP APIs with **`FastAPI`** + Pydantic request/response schemas + health checks
+   - Understanding modern inference engines (**`vLLM`** for open-weight LLMs with continuous batching; **`ONNX Runtime`** for low-latency ML in Python or Java!)
+4. **Packaging, CI/CD, Cloud & Governance**
+   - Reproducible multi-stage **Docker** containers (`Dockerfile` + `uv sync --frozen`)
+   - **CI/CD with GitHub Actions:** Automatically running `ruff`, `mypy`, `pytest`, and offline eval regression suites on every Pull Request
+   - Cloud deployment mental model (containers, object storage S3/GCS, managed Postgres/`pgvector`, GPU vs. CPU serving)
+   - Production monitoring (data drift, target drift, prompt regression) & **EU AI Act / AI Governance** essentials (risk tiers, transparency, audit logs, human oversight)
+
+**By the end of Module 14, you will understand:**
+How to quantitatively evaluate and trace ML and LLM systems, ship reproducible FastAPI + Docker services backed by automated CI/CD, and operate AI responsibly in production.
+
+---
+
+### >>> MILESTONE PROJECT 5 (Capstone): Production AI / ML / Data Science Service
+*(Unlocked after Modules 12–14: Deep Learning, Applied AI/MCP, Evals & MLOps)*
+
+Ship a complete, documented, GitHub-ready system end to end with **Docker + `uv` + `pytest` + CI (GitHub Actions) + Evaluation Report**. Choose the track matching your primary career target (or combine tracks!):
+
+- **Track A — Applied AI / Agent Engineer:**
+  A **Domain-Specific Hybrid RAG & MCP Tool-Calling Assistant** featuring Pydantic structured outputs, async LLM calls (`asyncio`), an MCP tool server, bounded stateful agent logic, tracing/cost logging, an automated JSONL offline eval suite measuring groundedness/latency/cost, served via `FastAPI` + `Docker`.
+- **Track B — Machine Learning / Deep Learning Engineer:**
+  A **Fine-Tuned PyTorch / Hugging Face Model Service (LoRA/Transfer Learning)** with reproducible training & experiment tracking (`MLflow`), exported to **ONNX** (bonus: benchmark inference in Python `FastAPI` **and** in your Java 21 `ONNX Runtime` microservice from `Java Journey` Milestone 18!), packaged with `Docker` + CI.
+- **Track C — Data Scientist:**
+  An **End-to-End Decision Science & Predictive Platform** using **SQL + `DuckDB` + `Polars`** over a realistic multi-table dataset, combining a rigorous **A/B experiment / causal analysis**, a tuned leak-free **GBDT model with `SHAP` explainability**, and a lightweight **FastAPI + interactive dashboard (Streamlit/Marimo)** translating technical metrics into clear business recommendations.
+
+---
+
+*Roadmap upgraded for 2026+ AI/ML Engineer & Data Scientist readiness! Open any completed guide (`Module_01_Foundations.md` through `Module_04_Core_Data_Structures.md`) or ask for **Module 05** whenever you're ready.*

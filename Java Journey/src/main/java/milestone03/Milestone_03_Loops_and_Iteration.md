@@ -152,7 +152,7 @@ for (int i = 1; i <= 10; i++) {
 
 # 🛠️ Milestone 3 Checkpoint: Hands-On Exercises & Mini-Project
 
-Create your solution files in ``.
+Create your solution files in `src/main/java/milestone03`.
 
 ---
 

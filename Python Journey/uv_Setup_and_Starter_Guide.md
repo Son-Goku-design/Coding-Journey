@@ -218,6 +218,31 @@ Python has many helpful developer tools (like `ruff` for checking code style). `
 
 ---
 
+## Tutorial 4: AI/ML & Data Science Stack with `uv` (Stage 3–4 Preview)
+
+Once you reach **Stage 3 (Modules 09–11)** and **Stage 4 (Modules 12–14)** of [`Python_Journey.md`](./Python_Journey.md), `uv` handles heavy scientific and AI dependencies cleanly with lockfiles:
+
+```bash
+# Create a dedicated AI/Data project (Python 3.12 or 3.13)
+uv init ml-project --python 3.12
+cd ml-project
+
+# Core Data Science, SQL & Classical ML stack
+uv add numpy pandas polars duckdb scikit-learn xgboost shap matplotlib seaborn pydantic
+
+# Code quality, static typing & automated tests
+uv add --dev pytest ruff mypy
+
+# Run interactive notebooks without polluting global Python
+uv run --with jupyter jupyter lab
+# Or modern reactive Python notebooks (great for Git diffs!):
+uvx marimo edit
+```
+
+> **Tip for Deep Learning (`PyTorch`):** When you reach Module 12, follow the official [uv PyTorch guide](https://docs.astral.sh/uv/guides/integration/pytorch/) to select CPU, CUDA (NVIDIA GPU), or macOS Apple Silicon (`mps`) wheels cleanly inside `pyproject.toml`.
+
+---
+
 ## Using `uv` with Your Code Editor (VS Code / Cursor / Antigravity)
 
 When you work inside a project folder that has a `.venv/`:

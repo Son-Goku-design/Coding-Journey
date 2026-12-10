@@ -161,7 +161,7 @@ public class Employee {
 
 # 🛠️ Milestone 7 Checkpoint: Hands-On Exercises & Mini-Project
 
-Create your solution files in ``.
+Create your solution files in `src/main/java/milestone07`.
 
 ---
 
@@ -191,7 +191,7 @@ Create `src/main/java/milestone07/SupportTicket.java`:
 ---
 
 ### 🏆 Mini-Project 7: Library Member & Book Lending System (*das Bibliotheks-Ausleihsystem*)
-Create two encapsulated classes inside ``:
+Create two encapsulated classes inside `src/main/java/milestone07`:
 1. **`LibraryBook.java`**:
    * `private final String isbn;`
    * `private String title;`

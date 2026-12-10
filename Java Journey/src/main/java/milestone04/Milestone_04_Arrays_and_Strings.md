@@ -145,7 +145,7 @@ Strings in Java are **Immutable (*unveränderlich*)**: once a `String` object is
 
 # 🛠️ Milestone 4 Checkpoint: Hands-On Exercises & Mini-Project
 
-Create your solution files in ``.
+Create your solution files in `src/main/java/milestone04`.
 
 ---
 

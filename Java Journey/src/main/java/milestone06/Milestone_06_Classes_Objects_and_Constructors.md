@@ -155,7 +155,7 @@ A variable of a class type (like `Book book1`) does **not** hold the object itse
 
 # 🛠️ Milestone 6 Checkpoint: Hands-On Exercises & Mini-Project
 
-Create your solution files in ``.
+Create your solution files in `src/main/java/milestone06`.
 
 ---
 
@@ -187,7 +187,7 @@ Create `src/main/java/milestone06/Smartphone.java`:
 ---
 
 ### 🏆 Mini-Project 6: Coffee Shop Order & Product System (*das Café-Bestellsystem*)
-Create two classes inside ``:
+Create two classes inside `src/main/java/milestone06`:
 1. **`CoffeeOrder.java`**:
    * Attributes: `String customerName`, `String drinkName`, `char size` (`'S'`, `'M'`, `'L'`), `double basePrice`, `boolean withOatMilk`.
    * Overloaded Constructors:

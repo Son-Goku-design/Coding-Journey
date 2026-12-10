@@ -4,8 +4,12 @@
 
 def multiply_all(*numbers):
     """Returns the product of any numbers."""
+    product = 1
     for num in numbers:
-        for a in numbers:
-            print(f" {num} x {a} = { num * a}")
+        product *= num
 
-multiply_all(4)
+    return product
+
+print(multiply_all(3,5)) # output: 15
+print(multiply_all(2,3,4,5)) # output: 120
+print(multiply_all()) # output: 1

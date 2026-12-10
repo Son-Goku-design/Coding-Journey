@@ -153,7 +153,7 @@ public static long factorial(int n) {
 
 # 🛠️ Milestone 5 Checkpoint: Hands-On Exercises & Mini-Project
 
-Create your solution files in ``.
+Create your solution files in `src/main/java/milestone05`.
 
 ---
 

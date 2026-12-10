@@ -173,7 +173,7 @@ public String toString() {
 
 # 🛠️ Milestone 8 Checkpoint: Hands-On Exercises & Mini-Project
 
-Create your solution files in ``.
+Create your solution files in `src/main/java/milestone08`.
 
 ---
 
@@ -193,7 +193,7 @@ Create `src/main/java/milestone08/AnimalHierarchyDemo.java` (or separate class f
 ---
 
 ### ✏️ Exercise 2: Bank Account Inheritance (`SavingsAccount` & `CheckingAccount`) (*Kontovererbung*)
-Create a bank account hierarchy in ``:
+Create a bank account hierarchy in `src/main/java/milestone08`:
 1. Superclass **`Account`**:
    * `protected String iban;` and `protected double balance;`
    * Constructor, `deposit(double amount)`, `public boolean withdraw(double amount)` (only allows withdrawal if `amount <= balance`), and `@Override public String toString()`.
@@ -205,7 +205,7 @@ Create a bank account hierarchy in ``:
 ---
 
 ### 🏆 Mini-Project 8: Company Payroll & Polymorphic Bonus System (*das Gehaltsabrechnungssystem*)
-Create a polymorphic payroll application in ``:
+Create a polymorphic payroll application in `src/main/java/milestone08`:
 1. Superclass **`StaffMember`**:
    * `protected String name;`, `protected int id;`, `protected double baseSalary;`
    * Constructor initializing all three.
